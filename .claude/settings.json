@@ -5,6 +5,8 @@
       "Bash(pytest:*)",
       "Bash(python tools/candidates.py:*)",
       "Bash(python tools/fit.py:*)",
+      "Bash(python3 tools/verification.py status:*)",
+      "Bash(python3 tools/verification.py diff:*)",
       "Bash(ruff check:*)"
     ]
   },
@@ -16,6 +18,16 @@
           {
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-forbidden-sites.py"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/research-verification-gate.py",
+            "timeout": 30
           }
         ]
       }

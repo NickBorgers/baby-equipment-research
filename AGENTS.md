@@ -49,6 +49,19 @@ Nick's CR account". `researcher.md` has the details and limits.
 A PreToolUse hook, `.claude/hooks/block-forbidden-sites.py`, enforces
 these rules and blocks calls that break them.
 
+The Firecrawl server and the CR proxy run on Nick's private network
+(his tailnet). In anyone else's clone they are unreachable. That is
+expected, and nothing here depends on them:
+
+- With no Firecrawl tools, search with WebSearch and read with WebFetch,
+  then re-read key quotes with `curl`.
+- With no proxy, do not read Consumer Reports at all. Write "not read:
+  proxy unavailable" in the note's open questions.
+- Claude Code may list `firecrawl` as "failed to connect" in `/mcp`, or ask
+  once whether to approve it. Decline, or add
+  `"disabledMcpjsonServers": ["firecrawl"]` to your own
+  `.claude/settings.local.json` to hide it. The session works without it.
+
 **2. Unknown is `null`, never a pass.** A `null` means "not researched yet".
 The fit check reports it as *insufficient data*, never as *fits*. Never fill a
 `null` with a plausible guess to make a check pass — that is exactly the
@@ -84,6 +97,9 @@ already source. `make check` fails if an accepted ADR lacks either field.
 confirms the generated docs are current, and runs the tests. If it fails, the
 work is not done.
 
+**5a. Verify research before it is committed.** See "Verify research
+before it is committed" below. A hook blocks the commit until you do.
+
 **6. Record what you could not answer.** Anything you hit and could not
 resolve goes in [`research/open-questions.md`](research/open-questions.md).
 That file is the backlog; an unknown that is not written there gets
@@ -114,6 +130,57 @@ recommendation with a short list of:
 
 Name each gap, even when it seems minor. Nick decides whether a gap
 matters. An unstated gap reads as "checked".
+
+## Verify research before it is committed
+
+`make check` proves the research is well formed. It does not prove it is
+true. A claim can pass every check and still say more than its source, carry
+a confidence label the rules do not allow, contradict another file, or go
+stale after a later decision. So an independent AI reviewer reads every
+research change before it is committed, pushed or merged.
+
+**Research content** is anything under `research/`, `decisions/`,
+`candidates/items/`, `household/`, `categories/` or `docs/`. Changes to
+`tools/`, `tests/` or config do not need the review.
+
+**How to run it.** After `make check` passes, call the Agent tool with
+subagent_type `research-verifier` and the prompt "Verify the research
+changes on this branch." The agent
+([`.claude/agents/research-verifier.md`](.claude/agents/research-verifier.md))
+checks five things against the repo's own notes and rules:
+
+1. Each claim says no more than its source.
+2. Each confidence label is what the rules allow for its source type.
+3. The changed files agree with each other and with the files they touch.
+4. Nothing went stale after a decision changed.
+5. No private details went in.
+
+It returns PASS or FAIL with findings. Fix every blocking finding and run
+it again. It may re-read a few public sources if a fetch tool works. If none
+works, it says "not spot-checked" and judges from the notes. It never needs
+Firecrawl or the CR proxy.
+
+**What it records.** The verifier writes a stamp,
+`.claude/verifications/<fingerprint>.json`. The fingerprint is a hash of
+every research file that differs from `origin/main`, as it is now. The stamp
+holds the verdict, the files, the date and the full report. Commit it with
+the change, so a reviewer can see who verified what. Run
+`python3 tools/verification.py status` to see whether the current content is
+verified.
+
+**The gate.** A PreToolUse hook,
+`.claude/hooks/research-verification-gate.py`, runs before `git commit`,
+`git push`, `gh pr create` and `gh pr merge`. If research files changed and
+no passing stamp matches them, it blocks the command and says how to run the
+verifier. Any edit to a research file after the verifier ran changes the
+fingerprint, so the old stamp no longer counts. The hook needs only
+`python3` and `git`, never calls a model or the network, and lets the
+command through if it hits an error of its own.
+
+**Do not write a stamp yourself.** The hook blocks stamp writes from
+anyone but the `research-verifier` agent. A person who wants to commit
+without the review can run git themselves, for example with a leading `!`
+in Claude Code. The hook only sees commands the agent runs.
 
 ## Usability research
 
@@ -209,6 +276,10 @@ Four project skills in `.claude/skills/` encode the workflows above:
 `research-note`, `adr-write`, `candidate-update`, `fit-check`. They carry the
 details — numbering, front matter, the schema, the fit method — so they do
 not have to be remembered.
+
+Two project agents in `.claude/agents/` do the rest: `researcher` looks
+facts up, and `research-verifier` reviews research changes before they are
+committed.
 
 ## Context worth carrying
 

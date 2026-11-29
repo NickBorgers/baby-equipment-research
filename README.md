@@ -49,6 +49,8 @@ tools/
   candidates.py    Validates the candidates and renders the generated docs.
   fit.py           The compatibility and fit checks.
   figures.py       Catches superseded figures left in hand-written prose.
+  verification.py  Fingerprints research changes and records AI review stamps.
+.claude/verifications/   Stamps from the research-verifier agent (see AGENTS.md).
 tests/             Tests for the data and the checks.
 
 docs/              GENERATED. Do not edit. `make docs` rebuilds these.

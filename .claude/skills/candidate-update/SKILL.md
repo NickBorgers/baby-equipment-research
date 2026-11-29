@@ -113,8 +113,17 @@ make check    # validate, confirm docs are current, run tests
 Open `docs/products/<id>.md` and read it once. It is what Nick reads first.
 Check that it shows the change and links the right notes.
 
-Commit the YAML and the regenerated `docs/` together. When you retire an id,
-`make docs` deletes its old page.
+Then run the verifier. Call the Agent tool with subagent_type
+`research-verifier` and the prompt "Verify the research changes on this
+branch." It checks each pro, con, summary and number against the note it
+links, and looks for text the change made stale. Fix every blocking finding
+and run it again. Run it last: any later edit to the YAML or `docs/` needs
+a new run. A hook blocks the commit until a fresh PASS exists (AGENTS.md,
+"Verify research before it is committed").
+
+Commit the YAML, the regenerated `docs/` and the verifier's stamp in
+`.claude/verifications/` together. When you retire an id, `make docs`
+deletes its old page.
 
 ## When validation fails
 

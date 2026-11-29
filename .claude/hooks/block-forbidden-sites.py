@@ -30,7 +30,9 @@ CR_MESSAGE = (
     "`curl -sL " + PROXY + "<same path>` with Bash (Nick's signed-in "
     "proxy), and follow the limits in .claude/agents/researcher.md "
     "('Consumer Reports: through Nick's proxy only'): a few pages per "
-    "question, save HTML only in the scratchpad."
+    "question, save HTML only in the scratchpad. The proxy answers only on "
+    "Nick's tailnet. If it does not answer, do not read CR at all: record "
+    "'not read: proxy unavailable' and go on."
 )
 NO_BOT_MESSAGE = (
     "Blocked: {site} must not be read with any automated tool. Its terms "

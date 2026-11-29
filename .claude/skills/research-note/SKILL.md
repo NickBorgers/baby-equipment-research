@@ -57,6 +57,15 @@ the candidates with no note behind it is a claim nobody can check later.
    `make docs` and `make check`. The product page in `docs/products/` now
    links the note.
 
+9. **Run the verifier before you commit.** Call the Agent tool with
+   subagent_type `research-verifier` and the prompt "Verify the research
+   changes on this branch." It checks each claim against its source, the
+   confidence labels against step 5, and the note against the files it
+   touches. Fix every blocking finding and run it again. Commit the stamp
+   it writes in `.claude/verifications/` with the note. A hook blocks the
+   commit until a fresh PASS exists (AGENTS.md, "Verify research before it
+   is committed").
+
 ## What not to do
 
 - Do not fill a `null` with a plausible-looking guess. `null` means "not
