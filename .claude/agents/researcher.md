@@ -139,6 +139,9 @@ it on his tailnet. Decided by Nick, 2026-11-28.
   Nick's CR account".
 - CR's terms forbid automated access, so each read carries a risk to
   Nick's account. That risk is why the limits above exist.
+- A PreToolUse hook, `.claude/hooks/block-forbidden-sites.py`, enforces
+  these rules. It blocks any call that reads consumerreports.org,
+  reddit.com or amazon.com directly.
 - CR scores are lab results, so they are medium confidence. Each lab
   scores differently, so never compare CR scores with another lab's.
 

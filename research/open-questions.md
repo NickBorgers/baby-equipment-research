@@ -65,7 +65,8 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   jogging. That puts a compact fold and low weight ahead of big wheels and
   suspension, and the stroller must work for a newborn from day one (lie
   flat, or carry the infant car seat). Follow-up: item 20.
-  (`lifestyle.notes`)
+  2026-11-29 (Nick): **no rough terrain** — the stroller does not need to
+  handle trails, gravel or similar ground. (`lifestyle.notes`)
 
 ## Shape decisions (each likely becomes an ADR)
 
@@ -80,7 +81,7 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   out every trip. This decision comes first: it decides whether the car
   seat ↔ stroller compatibility matters at all.
 
-- [ ] **10. Full-size, compact, or travel stroller — or more than one?**
+- [x] **10. Full-size, compact, or travel stroller — or more than one?**
   **One stroller** (Nick, 2026-11-28), for daily use and travel. Still open:
   which size class that one stroller is; the usability round decides it.
   Depends on items 3, 5, 8 and 20. Item 8's answer (travel from the start,
@@ -89,6 +90,9 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   in bin on published size, so every option is a gate check. The compact
   ones (Minu V3, Mockingbird Travel, Zoe Tour V3) weigh 14.5-17.7 lb; the
   full-size ones 22-30 lb.
+  Leaning compact or travel (Nick, 2026-11-29), because of the travel
+  plans. **Decided 2026-11-29 (Nick): compact — the UPPAbaby Minu V3**
+  ([0005](../decisions/0005-buy-the-uppababy-minu-v3.md)).
 
 - [ ] **11. Basic bassinet or a smart (responsive) bassinet — and buy, rent,
   or used?** Smart bassinets are much more expensive and are often rented.
@@ -98,6 +102,8 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   categories?** Car seats have an expiry date and should not be reused after
   a crash, so a used car seat needs a known history. Strollers and bassinets
   need a recall check against the exact model and manufacture date.
+  Stroller, 2026-11-29 (Nick): **buying new.** Car seat and bassinet: not
+  asked.
 
 - [ ] **13. Same brand across categories?** Staying in one brand ecosystem
   can simplify the travel system but narrows the choices.
@@ -506,15 +512,15 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
 
 - [ ] **49. How does the Aria V2 sit on each stroller, hands-on?** No
   reviewer tested any UPPAbaby seat on any stroller candidate: lock feel,
-  carrier height, wobble, basket access. A store visit with the Aria V2
-  would settle it for the UPPAbaby strollers. For the Mockingbird Travel
+  carrier height, wobble, basket access. For the Minu V3, the home test in
+  [0005](../decisions/0005-buy-the-uppababy-minu-v3.md) settles it. For the Mockingbird Travel
   and Zoe Tour V3, ask the makers whether they tested the Aria V2. Notes:
   [Minu V3](notes/2026-11-28-uppababy-minu-v3-usability.md),
   [full-size](notes/2026-11-28-uppababy-full-size-usability.md),
   [Mockingbird](notes/2026-11-28-mockingbird-travel-stroller-usability.md),
   [Zoe](notes/2026-11-28-zoe-tour-v3-usability.md).
 
-- [ ] **50. Our gravel driveway: packed or loose, and how far?** Nick,
+- [x] **50. Our gravel driveway: packed or loose, and how far?** Nick,
   2026-11-28: the house has a gravel driveway. Reviewers found small gravel
   "an effort" for the Cruz V3 and poor for the Minu V3; the Zoe Tour V3
   manual bans "rough roads"
@@ -523,3 +529,19 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   to supply: packed or loose/deep, and whether it is a short car-to-door
   stretch or a walking route. Then, if it matters, a narrow search for
   gravel reports on the finalists, or a store test.
+  **Answered 2026-11-29 (Nick): the stroller will not cross the gravel
+  driveway.** Even if the wheels could, the ride would be too rough for the
+  baby. Gravel performance does not decide the stroller.
+
+- [ ] **51. Does our diaper bag fit the stroller basket?** Nick,
+  2026-11-29: the diaper bag is a lululemon New Parent Backpack 17L,
+  31 × 20 × 40 cm (12.2 × 7.9 × 15.7 in) per
+  [lululemon](https://shop.lululemon.com/p/new-parent-backpack/zhc29m178b)
+  (snippet only, low confidence, 2026-11-29). UPPAbaby publishes only a 20 lb limit for
+  the Minu V3 basket, no dimensions. Reviewers disagree: "our large diaper
+  bag easily fits" ([BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3));
+  two owners found it tight for a big diaper bag
+  ([bundle note](notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md)).
+  With the car seat on, basket access is unknown (item 49). Settle it in
+  the home test in [0005](../decisions/0005-buy-the-uppababy-minu-v3.md):
+  the packed backpack, with and without the Aria V2 on.

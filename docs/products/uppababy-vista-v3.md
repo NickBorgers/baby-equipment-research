@@ -5,11 +5,11 @@
 
 - **Id:** `uppababy-vista-v3`
 - **Category:** stroller
-- **Status:** candidate
+- **Status:** rejected
 - **Price:** $999.99
 - **Brand:** UPPAbaby
 - **Maker's page:** <https://uppababy.com/strollers/full-size/vista-v3/james/>
-- **Decision:** none yet
+- **Decision:** [ADR 0005: Buy the UPPAbaby Minu V3 as our one stroller](../../decisions/0005-buy-the-uppababy-minu-v3.md)
 
 ## Key specs
 
@@ -49,15 +49,7 @@
 
 - **Takes directly:** [`uppababy-aria-v2`](uppababy-aria-v2.md), [`uppababy-mesa-v3`](uppababy-mesa-v3.md)
 
-| Against | Result | Detail |
-| --- | --- | --- |
-| [`uppababy-aria-v2`](uppababy-aria-v2.md) | fits | direct, no adapter |
-| [`uppababy-mesa-v3`](uppababy-mesa-v3.md) | fits | direct, no adapter |
-| 2022 Tesla Model Y trunk | fits | folded size vs. trunk, rotation allowed |
-| narrowest doorway | fits | open width vs. door width |
-| airline overhead bin | **does not fit** | folded size vs. strictest bin limit; gate check is the fallback |
-
-[FIT.md](../FIT.md) explains the method.
+Rejected candidates are not fit-checked.
 
 ## Still unknown
 

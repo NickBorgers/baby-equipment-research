@@ -46,6 +46,8 @@ quotes. Never read reddit.com or amazon.com with any automated tool;
 their terms forbid it. Read Consumer Reports only through Nick's
 signed-in proxy, a few pages at a time, and cite it as "read through
 Nick's CR account". `researcher.md` has the details and limits.
+A PreToolUse hook, `.claude/hooks/block-forbidden-sites.py`, enforces
+these rules and blocks calls that break them.
 
 **2. Unknown is `null`, never a pass.** A `null` means "not researched yet".
 The fit check reports it as *insufficient data*, never as *fits*. Never fill a

@@ -5,11 +5,11 @@
 
 - **Id:** `mockingbird-travel-stroller`
 - **Category:** stroller
-- **Status:** candidate
+- **Status:** shortlisted
 - **Price:** $399.00
 - **Brand:** Mockingbird
 - **Maker's page:** <https://hellomockingbird.com/products/mockingbird-travel-stroller>
-- **Decision:** none yet
+- **Decision:** [ADR 0005: Buy the UPPAbaby Minu V3 as our one stroller](../../decisions/0005-buy-the-uppababy-minu-v3.md)
 
 ## Key specs
 
@@ -85,3 +85,4 @@ The notes below and `research/open-questions.md` may list more.
 - [2026-11-28-stroller-recall-check-method.md](../../research/notes/2026-11-28-stroller-recall-check-method.md)
 - [2026-11-28-non-uppababy-strollers-for-aria-v2.md](../../research/notes/2026-11-28-non-uppababy-strollers-for-aria-v2.md)
 - [2026-11-28-mockingbird-travel-stroller-usability.md](../../research/notes/2026-11-28-mockingbird-travel-stroller-usability.md)
+- [2026-11-29-stroller-return-policies.md](../../research/notes/2026-11-29-stroller-return-policies.md)

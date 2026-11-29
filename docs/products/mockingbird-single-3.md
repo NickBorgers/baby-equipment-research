@@ -5,11 +5,11 @@
 
 - **Id:** `mockingbird-single-3`
 - **Category:** stroller
-- **Status:** candidate
+- **Status:** rejected
 - **Price:** $475.00
 - **Brand:** Mockingbird
 - **Maker's page:** <https://hellomockingbird.com/products/mockingbird-stroller>
-- **Decision:** none yet
+- **Decision:** [ADR 0005: Buy the UPPAbaby Minu V3 as our one stroller](../../decisions/0005-buy-the-uppababy-minu-v3.md)
 
 ## Key specs
 
@@ -47,15 +47,7 @@
 - **Takes with adapter:** [`uppababy-aria-v2`](uppababy-aria-v2.md) (Mockingbird Car Seat Adapter, Uppababy option ($50))
 - **Takes with adapter:** [`uppababy-mesa-v3`](uppababy-mesa-v3.md) (Mockingbird Car Seat Adapter, Uppababy option ($50))
 
-| Against | Result | Detail |
-| --- | --- | --- |
-| [`uppababy-aria-v2`](uppababy-aria-v2.md) | fits | with adapter: Mockingbird Car Seat Adapter, Uppababy option ($50) |
-| [`uppababy-mesa-v3`](uppababy-mesa-v3.md) | fits | with adapter: Mockingbird Car Seat Adapter, Uppababy option ($50) |
-| 2022 Tesla Model Y trunk | fits | folded size vs. trunk, rotation allowed |
-| narrowest doorway | insufficient data | open width vs. door width |
-| airline overhead bin | **does not fit** | folded size vs. strictest bin limit; gate check is the fallback |
-
-[FIT.md](../FIT.md) explains the method.
+Rejected candidates are not fit-checked.
 
 ## Still unknown
 

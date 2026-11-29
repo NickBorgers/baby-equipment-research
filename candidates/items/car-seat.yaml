@@ -6,7 +6,7 @@
 - id: uppababy-aria-v2
   name: UPPAbaby Aria V2 (1002-ARI, US)
   category: car-seat
-  status: selected
+  status: ordered
   summary: >-
     Selected under [ADR 0004](../../decisions/0004-buy-the-uppababy-aria-v2.md).
     Its base has a load leg and an anti-rebound panel
@@ -75,6 +75,7 @@
     - 2026-11-28-consumer-reports-infant-seats.md
     - 2026-11-28-infant-seats-firecrawl-retry.md
     - 2026-11-28-load-leg-sled-test-evidence.md
+    - 2026-11-29-uppababy-minu-v3-aria-v2-bundle.md
 - id: uppababy-mesa-v3
   name: UPPAbaby Mesa V3 (US)
   category: car-seat
