@@ -150,7 +150,7 @@ handlebar, no hands-on car seat test; misuse risks above).
 ## Open questions
 
 - The Aria V2 on the Minu V3: lock, wobble, carrier height, basket access.
-  Store visit (open question 28).
+  Home test in ADR 0005 (open questions 28 and 49).
 - As-used weight and folded size with the bumper bar and adapters.
 - Does one brake pedal lock both rear wheels?
 - Wheel removal for the travel bag on the V3: ask UPPAbaby.

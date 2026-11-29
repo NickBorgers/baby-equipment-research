@@ -22,7 +22,8 @@ what does the maker claim on that page?
   Stroller", so they review the stroller, not the bundle. One is marked
   "GIFTED".
 - [UPPAbaby Travel Systems index](https://uppababy.com/bundles/) — primary,
-  seen in Firecrawl search results 2026-11-29. Lists Cruz V3, Vista V3 and
+  snippet only (seen in Firecrawl search results 2026-11-29, not opened;
+  low confidence). Lists Cruz V3, Vista V3 and
   Minu V3 bundles with the Aria V2, and a Minu V3 + Mesa V3 bundle.
 - Aria V2 US manual 260724, p. 67, as quoted in the
   [full-size note](2026-11-28-uppababy-full-size-usability.md) — primary.
@@ -38,8 +39,10 @@ what does the maker claim on that page?
   $399.99 + adapters $39.99 (prices from `candidates/items/`). The bundle
   saves nothing. Its gain is that the adapters come in the box.
 - UPPAbaby sells the same kind of bundle for the Cruz V3 and Vista V3 with
-  the Aria V2, and for the Kona (Kona note). A bundle exists for most
-  UPPAbaby strollers, so it does not single out the Minu V3.
+  the Aria V2, and for the Kona (Kona note). The Cruz V3 and Vista V3
+  bundles come from the index page, snippet only, low confidence. A bundle
+  likely exists for most UPPAbaby strollers, so it does not single out the
+  Minu V3.
 
 ### Attachment
 
@@ -79,6 +82,8 @@ what does the maker claim on that page?
 ## Confidence
 
 - **High:** price, contents, page wording (maker page, read word for word).
+- **Low:** that UPPAbaby sells Cruz V3 and Vista V3 bundles with the
+  Aria V2 (index page seen as a search snippet only).
 - **Low:** owner reviews (stroller reviews, one gifted, selected by the
   site's default sort "Highest to Lowest Rating").
 

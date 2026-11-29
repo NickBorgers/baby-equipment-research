@@ -81,6 +81,11 @@ Use them as your main way to read pages.
   `select:mcp__firecrawl__firecrawl_scrape,mcp__firecrawl__firecrawl_search,mcp__firecrawl__firecrawl_map`.
   If they are not listed at all, the server is not connected. Say so in
   the report, then use the fallbacks below.
+- **The server runs on Nick's private network.** A friend's clone cannot
+  reach it, and its tools will be missing or fail. That is expected. Do
+  not retry it. Search with `WebSearch`, read pages with `WebFetch`
+  (re-read key quotes with `curl -sL -A 'Mozilla/5.0'`), and say in the
+  report that Firecrawl was not available.
 
 - **Read a page with `firecrawl_scrape`.** Set `onlyMainContent: true`.
   It renders JavaScript and returns the page text as markdown, word for
@@ -144,6 +149,13 @@ it on his tailnet. Decided by Nick, 2026-11-28.
   reddit.com or amazon.com directly.
 - CR scores are lab results, so they are medium confidence. Each lab
   scores differently, so never compare CR scores with another lab's.
+- **The proxy answers only on Nick's tailnet.** In a friend's clone, or
+  when Nick's network is down, it will not resolve or will time out.
+  Try it once with a short timeout, for example
+  `curl -sL -m 10 -o "$scratch/cr.html" -w '%{http_code}' <proxy URL>`.
+  If that fails, do not retry and do not look for another way in. Write
+  "Consumer Reports: not read: proxy unavailable" under Open questions,
+  and go on with the other sources.
 
 ### Sites you must not read with any automated tool
 

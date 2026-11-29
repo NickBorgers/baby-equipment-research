@@ -70,6 +70,21 @@ travel system. Skip it for reversible details; those go in the candidate's
    candidate in `candidates/items/*.yaml`. Then run `make docs` and
    `make check`.
 
+8. **Look for text the decision made stale.** A decision changes what other
+   files should say: pros and cons about the option not chosen, open
+   questions that plan a step the decision replaced, "buy separately" or
+   "next step" text. Search the candidates, the category README and
+   `research/open-questions.md`, and fix them in the same change.
+
+9. **Run the verifier before you commit.** Call the Agent tool with
+   subagent_type `research-verifier` and the prompt "Verify the research
+   changes on this branch." It checks the ADR's claims against its notes,
+   the sections against each other, and the other files for staleness. Fix
+   every blocking finding and run it again. Commit the stamp it writes in
+   `.claude/verifications/` with the ADR. A hook blocks the commit until a
+   fresh PASS exists (AGENTS.md, "Verify research before it is
+   committed").
+
 ## Superseding a decision
 
 Never edit an accepted ADR to say something different. Doing so erases the

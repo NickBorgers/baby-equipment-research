@@ -70,8 +70,13 @@ soon as it arrives (see Consequences).
 ## Rationale
 
 **1. Compact suits how we travel.** The compact candidates weigh 14.5-17.7
-lb; the full-size ones 22-30 lb
-([specs note](../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md)).
+lb, maker figures; the Minu's 16.7 lb is also BabyGearLab's measurement
+([Zoe note](../research/notes/2026-11-28-zoe-tour-v3-usability.md),
+[Mockingbird note](../research/notes/2026-11-28-mockingbird-travel-stroller-usability.md),
+[Minu note](../research/notes/2026-11-28-uppababy-minu-v3-usability.md));
+the full-size ones 22-30 lb
+([full-size note](../research/notes/2026-11-28-uppababy-full-size-usability.md),
+[specs note](../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md)).
 No candidate fits the 22 × 14 × 9 in overhead bin on published size, so
 every one is gate-checked
 ([specs note](../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md)).
@@ -130,9 +135,12 @@ basket ([Zoe note](../research/notes/2026-11-28-zoe-tour-v3-usability.md)).
   reason as the full-size UPPAbaby strollers
   ([note](../research/notes/2026-11-28-non-uppababy-strollers-for-aria-v2.md)).
 - **Buying the stroller, adapters and car seat separately, the stroller
-  from Nordstrom.** Nordstrom accepts opened returns case by case; most
-  other sellers, including UPPAbaby.com, accept only unopened ones. Buying
-  separately would have kept the stroller returnable after a home test
+  from Nordstrom.** Nordstrom accepts opened returns case by case. Of the
+  other sellers checked, UPPAbaby.com and Babylist accept only unopened
+  items, and Target may refuse opened ones (Babylist and Target from
+  snippets only).
+  Buying separately might have kept the stroller returnable after a home
+  test, at Nordstrom's discretion
   ([returns note](../research/notes/2026-11-29-stroller-return-policies.md)).
   It lost to convenience: the bundle ($939.97 at UPPAbaby) costs the same,
   comes as one order, and includes the right adapters
@@ -149,6 +157,21 @@ So the home test below may not end in a return. If it finds a problem,
 the routes are UPPAbaby support and the 3-year stroller warranty, or
 buying the fallback stroller as well. Keep all packaging until the test is
 done, and check the seller's policy before opening the boxes.
+
+**What the bundle changes for the car seat** (amended 2026-11-29, after
+the bundle purchase; the decision itself is unchanged). ADR
+[0004](0004-buy-the-uppababy-aria-v2.md) plans a test install of the Aria V2
+in our Model Y, with the Mesa V3 as fallback. With the seat bought in the
+bundle, an opened seat probably cannot be returned, so that fallback now
+means buying a second seat (open question 52). ADR
+[0001](0001-car-seat-must-meet-fmvss-213a.md) also requires checking the
+unit itself: read its "Manufactured in" label. A seat made on or after
+2026-12-05 must be certified to 213a, unless the date moves again (open
+question 24). One made earlier needs UPPAbaby's confirmation that units
+from that production period are certified to 213a. Its product page claims
+213a for the Aria V2 but gives no production period
+([213a note](../research/notes/2026-11-27-fmvss-213a-status-and-infant-seats.md)).
+Record the month and year in the Aria V2's `notes`.
 
 **Checks we make at home, as soon as it arrives:**
 

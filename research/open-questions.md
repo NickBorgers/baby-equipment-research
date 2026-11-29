@@ -296,7 +296,8 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   no ground-to-carrier height published for any UPPAbaby stroller. No
   manual gives a handlebar limit in pounds; basket limits are 20 lb (Minu
   V3, Ridge V2) and 30 lb (Vista V3, Cruz V3). No tip-over reports found
-  (Reddit blocked). Still open: a tape measure in a store.
+  (Reddit blocked). Still open: a tape measure; for the Minu V3, in the
+  home test in [0005](../decisions/0005-buy-the-uppababy-minu-v3.md).
   Standard, 2026-11-28
   ([note](notes/2026-11-28-stroller-standard-astm-f833.md)): F833 sets no
   limit on carrier height. One unverified 2024 report says a Minu V2 with
@@ -545,3 +546,16 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   With the car seat on, basket access is unknown (item 49). Settle it in
   the home test in [0005](../decisions/0005-buy-the-uppababy-minu-v3.md):
   the packed backpack, with and without the Aria V2 on.
+
+- [ ] **52. The Aria V2 fallback after buying the bundle.** ADR 0004 plans
+  a test install in our Model Y, with the Mesa V3 as fallback. The seat
+  came in the Minu V3 bundle (Nick, 2026-11-29). UPPAbaby.com, Babylist
+  (snippet only) and Nordstrom take car seats back only unopened, and
+  Target may refuse opened items
+  ([returns note](notes/2026-11-29-stroller-return-policies.md)). If the
+  base fails the test install, is the plan to buy a Mesa V3 as well? Also
+  record the unit's "Manufactured in" month and year. If it is before
+  2026-12-05, get UPPAbaby's confirmation that units from that production
+  period are certified to 213a (ADR 0001;
+  [213a note](notes/2026-11-27-fmvss-213a-status-and-infant-seats.md)).
+  Household to answer.

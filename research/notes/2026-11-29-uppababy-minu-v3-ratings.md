@@ -90,5 +90,5 @@ Add this note to `research_notes`.
 
 ## Open questions
 
-- What do the one-star owner reviews say? Read before the return window
-  closes, so a common failure can be checked at home.
+- What do the one-star owner reviews say? Read before opening the boxes,
+  since a return after opening may not be possible (ADR 0005), so a common failure can be checked at home.

@@ -44,6 +44,23 @@ def test_cr_blocked_with_proxy_hint(tool):
     result = call(tool, url="https://www.consumerreports.org/babies-kids/car-seats/")
     assert result.returncode == 2
     assert "consumer-reports.featherback-mermaid.ts.net" in result.stderr
+    # Friends' clones cannot reach the proxy; the message says what to do.
+    assert "not read: proxy unavailable" in result.stderr
+
+
+def test_blocking_needs_no_network_or_tailnet():
+    """The rules are string matches. A bare env with dead proxies still blocks."""
+    env = {"PATH": "/usr/bin:/bin", "HTTPS_PROXY": "http://127.0.0.1:9"}
+    result = subprocess.run(
+        [sys.executable, str(HOOK)],
+        input=json.dumps(
+            {"tool_name": "WebFetch", "tool_input": {"url": "https://www.reddit.com/r/x"}}
+        ),
+        capture_output=True,
+        text=True,
+        env=env,
+    )
+    assert result.returncode == 2
 
 
 def test_cr_proxy_curl_allowed():
