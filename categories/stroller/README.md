@@ -14,16 +14,17 @@ car seat.
   **accepted.** The stroller outlasts the infant seat: newborn-capable on
   its own, rated to about 50 lb, and takes the infant seat by adapter.
   Frame strollers are out.
-
-Open question 10 (full-size, compact or travel) is still open — see
-[`research/open-questions.md`](../../research/open-questions.md).
+- [0005](../../decisions/0005-buy-the-uppababy-minu-v3.md) — **accepted.**
+  We buy the UPPAbaby Minu V3, a compact stroller, as our one stroller.
+  The Mockingbird Travel Stroller is the fallback if it fails the home test.
 
 ## Candidates
 
 Eight candidates from the first round (2026-11-28), all of which take the
 Aria V2 or may: five UPPAbaby strollers, the Mockingbird Travel and Single
-3.0, and the Zoe Tour V3. Specs only so far; usability is not yet judged.
-See [`candidates/items/stroller.yaml`](../../candidates/items/stroller.yaml)
+3.0, and the Zoe Tour V3. After usability research, 0005 selected the
+Minu V3, kept the Mockingbird Travel as the fallback, and rejected the
+rest. See [`candidates/items/stroller.yaml`](../../candidates/items/stroller.yaml)
 and the generated [`docs/COMPARISON.md`](../../docs/COMPARISON.md).
 
 ## What to judge
@@ -39,7 +40,8 @@ based on reviews.
   tell it is locked. Brake reliability. Stability with the car seat on,
   including how high the carrier sits (open question 28).
 - **Daily friction:** fold and unfold (one hand? does it stand when
-  folded?), push and steering on rough ground, canopy, basket access with
+  folded?), push and steering on pavement and curbs (rough terrain is not
+  needed, open question 8), canopy, basket access with
   the car seat on, carrying it folded through an airport.
 - **Sources:** see "Usability research" in [`AGENTS.md`](../../AGENTS.md).
 

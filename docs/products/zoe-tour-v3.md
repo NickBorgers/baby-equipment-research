@@ -5,11 +5,11 @@
 
 - **Id:** `zoe-tour-v3`
 - **Category:** stroller
-- **Status:** candidate
+- **Status:** rejected
 - **Price:** $299.00
 - **Brand:** Zoe
 - **Maker's page:** <https://zoebaby.com/products/zoe-tour-single-stroller>
-- **Decision:** none yet
+- **Decision:** [ADR 0005: Buy the UPPAbaby Minu V3 as our one stroller](../../decisions/0005-buy-the-uppababy-minu-v3.md)
 
 ## Key specs
 
@@ -43,7 +43,7 @@ Misuse risks come first.
 
 - **Misuse risk:** two brake pedals, one per side; a [V3 reviewer](https://strollermom.com/stroller/zoe-strollers) and a [V3 owner](https://zoebaby.com/products/zoe-tour-single-stroller) flag it, and a [V2 tester](https://www.lucieslist.com/review/zoe-the-tour-stroller-review/) had the stroller roll when half-set.
 - **Misuse risk:** the newborn wrap must be fastened or the leg-opening strangulation warning applies; the [manual](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_Manual.pdf?v=1781285525) names two different fastening points.
-- The [manual](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_Manual.pdf?v=1781285525) bans use on "rough roads", which conflicts with daily walks on rough ground.
+- The [manual](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_Manual.pdf?v=1781285525) bans use on "rough roads"; we do not need rough terrain (open question 8), but uneven city pavement may count.
 - Does not stand when folded; carry strap is a $20 extra; basket only 10 lb ([usability note](../../research/notes/2026-11-28-zoe-tour-v3-usability.md)).
 - No reviewer has tested an UPPAbaby seat on it; the canopy may need to come off one side with the car seat on ([adapter sheet](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_UPPAbaby_Adapter_Manual.pdf?v=1781483081)).
 - Usability evidence is thin; the fuller reviews are of the Tour V2, a different version ([usability note](../../research/notes/2026-11-28-zoe-tour-v3-usability.md)).
@@ -54,15 +54,7 @@ Misuse risks come first.
 - **Takes with adapter:** [`uppababy-aria-v2`](uppababy-aria-v2.md) (Tour V3 UPPAbaby Car Seat Adapter, model 810033595783 ($55))
 - **Takes with adapter:** [`uppababy-mesa-v3`](uppababy-mesa-v3.md) (Tour V3 UPPAbaby Car Seat Adapter, model 810033595783 ($55))
 
-| Against | Result | Detail |
-| --- | --- | --- |
-| [`uppababy-aria-v2`](uppababy-aria-v2.md) | fits | with adapter: Tour V3 UPPAbaby Car Seat Adapter, model 810033595783 ($55) |
-| [`uppababy-mesa-v3`](uppababy-mesa-v3.md) | fits | with adapter: Tour V3 UPPAbaby Car Seat Adapter, model 810033595783 ($55) |
-| 2022 Tesla Model Y trunk | fits | folded size vs. trunk, rotation allowed |
-| narrowest doorway | fits | open width vs. door width |
-| airline overhead bin | **does not fit** | folded size vs. strictest bin limit; gate check is the fallback |
-
-[FIT.md](../FIT.md) explains the method.
+Rejected candidates are not fit-checked.
 
 ## Still unknown
 

@@ -6,10 +6,23 @@
 - id: uppababy-minu-v3
   name: UPPAbaby Minu V3 (0803-MIN, US)
   category: stroller
-  status: candidate
+  status: ordered
+  summary: >-
+    Selected under [ADR 0005](../../decisions/0005-buy-the-uppababy-minu-v3.md)
+    as our one stroller. It weighs 16.7 lb, works from birth to 50 lb, and
+    takes the Aria V2 on UPPAbaby's own adapters
+    ([usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md),
+    [bundle note](../../research/notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md)).
+    BabyGearLab ranked it the best overall travel stroller, and Consumer
+    Reports named it a 2026 Top Pick with safety 5/5
+    ([ratings note](../../research/notes/2026-11-29-uppababy-minu-v3-ratings.md)).
+    Its costs: the seat is not fully flat, the wheels are weak on rough
+    ground, the basket is small, and no one has reported the Aria V2 on it
+    ([usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md)).
   brand: UPPAbaby
   price_usd: 499.99
   vendor_url: https://uppababy.com/strollers/lightweight/minu-v3/james/
+  decision: "0005"
   specs:
     weight_lb: 16.7          # maker "True weight"; BabyGearLab measured 16.7
     folded_in: [21.5, 18, 10]  # maker; BabyGearLab measured 21.6 x 17.6 x 9.2
@@ -29,19 +42,22 @@
       uppababy-mesa-v3: Adapters for Minu V3 (Aria & Mesa), 0904-MMA-WW
     incompatible: []
   pros:
+    - "Top-rated by two independent labs: BabyGearLab's Best Overall Travel Stroller (#1 of 12, score 81, 2026-09-28) and Consumer Reports' 2026 Top Pick for lightweight strollers, safety 5/5 ([ratings note](../../research/notes/2026-11-29-uppababy-minu-v3-ratings.md))."
     - "Toddler seat approved from birth to 50 lb with no add-on ([US manual 250127](https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf))."
     - "Lightest and smallest folded of the UPPAbaby line, 16.7 lb ([maker](https://uppababy.com/strollers/lightweight/minu-v3/james/) and [BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3))."
     - "Smooth on pavement and up curbs; CR maneuverability 5/5 ([usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md))."
     - "Canopy is large with a mesh window and UPF 50+; stands when folded ([BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3), [CR](https://www.consumerreports.org/babies-kids/strollers/uppababy-minu-v3/m418632/))."
     - "The $99.99 travel bag includes TravelSafe, covering air-travel damage for 4 years ([maker](https://uppababy.com/accessories/strollers-accessories/minu-travelbag/))."
+    - "UPPAbaby sells it bundled with the Aria V2, adapters included, at $939.97 — the same as buying the three parts separately. The Aria V2 manual lists the Minu with adapters ([bundle note](../../research/notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md))."
   cons:
+    - "Misuse risk: UPPAbaby's bundle page says the carrier can face outward on the Minu V3; the Aria V2 and Minu V3 manuals describe only parent-facing. Follow the manuals ([bundle note](../../research/notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md))."
     - "Misuse risk: the adapter's colour dots show it is on the frame, not that the carrier is latched. Lift the carrier every time ([maker](https://uppababy.com/accessories/strollers-accessories/adapters-for-minu-v3/); [Aria V2 manual](https://back.prod.uppababy.com/media/4b/51/e9/1794583326/US-EN_1002-ARI_AriaV2Manual_260724.pdf))."
     - "Misuse risk: newborn use needs the full recline and the rear crotch slot; the seat is not fully flat (157.7°, [BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3)), and two reviewers would hesitate with a tiny newborn ([BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3), [Mumsnet](https://www.mumsnet.com/reviews/uppababy-minu-v3-stroller-review))."
     - "Misuse risk: one owner says the brake held only one wheel (snippet only; [usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md)). Check both wheels."
     - "No hands-on test of any Aria or Mesa on the Minu V3 found; lock feel, wobble and carrier height unknown ([usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md))."
-    - "Small wheels struggle on gravel, cobbles and grass ([CR](https://www.consumerreports.org/babies-kids/strollers/uppababy-minu-v3/m418632/), [MadeForMums](https://www.madeformums.com/reviews/uppababy-minu-v3-pushchair-review), [BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3))."
+    - "Small wheels struggle on gravel, cobbles and grass ([CR](https://www.consumerreports.org/babies-kids/strollers/uppababy-minu-v3/m418632/), [MadeForMums](https://www.madeformums.com/reviews/uppababy-minu-v3-pushchair-review), [BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3)). Rough terrain, including our gravel driveway, is not needed (open questions 8 and 50)."
     - "Handlebar does not adjust; fold is one-handed for some testers but not others ([usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md))."
-    - "Needs a $39.99 adapter for the Aria V2 ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md))."
+    - "Needs a $39.99 adapter for the Aria V2; the bundle we bought includes it ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md))."
     - "Does not fit the 22 x 14 x 9 in overhead bin on published or measured size, despite the maker's \"fits in any overhead bin\" claim ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md))."
     - "No bassinet or newborn insert made for it ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md))."
     - "Bumper bar is a $39.99 extra ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md))."
@@ -50,20 +66,25 @@
     - The car seat attaches with the seat fully reclined ([adapter page](https://uppababy.com/accessories/strollers-accessories/adapters-for-minu-v3/)).
     - Unknown: as-used weight with canopy, bumper bar and adapters ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md)).
     - Unknown: folded size with adapters on ([specs note](../../research/notes/2026-11-28-uppababy-strollers-specs-and-gates.md)).
+    - Returns: UPPAbaby.com takes back only unopened items; Nordstrom accepts opened returns case by case, with no time limit and no restocking fee ([returns note](../../research/notes/2026-11-29-stroller-return-policies.md)).
     - Unknown: carrier height on the stroller, open question 28 ([Aria V2 stroller note](../../research/notes/2026-11-28-uppababy-aria-v2-on-stroller-and-model-y.md)).
   research_notes:
     - 2026-11-28-stroller-recall-check-method.md
     - 2026-11-28-uppababy-strollers-specs-and-gates.md
     - 2026-11-28-uppababy-aria-v2-on-stroller-and-model-y.md
     - 2026-11-28-uppababy-minu-v3-usability.md
+    - 2026-11-29-uppababy-minu-v3-aria-v2-bundle.md
+    - 2026-11-29-stroller-return-policies.md
+    - 2026-11-29-uppababy-minu-v3-ratings.md
 
 - id: uppababy-kona
   name: UPPAbaby Kona (2201-KNA, US)
   category: stroller
-  status: candidate
+  status: rejected
   brand: UPPAbaby
   price_usd: 649.99
   vendor_url: https://uppababy.com/strollers/full-size/kona/james/
+  decision: "0005"
   specs:
     weight_lb: 22            # maker "Frame & seat"; bundle page says 21.2; not measured
     folded_in: [25.8, 21, 13.4]  # maker, with seat
@@ -105,10 +126,11 @@
 - id: uppababy-cruz-v3
   name: UPPAbaby Cruz V3 (0403-CRZ, US)
   category: stroller
-  status: candidate
+  status: rejected
   brand: UPPAbaby
   price_usd: 899.99
   vendor_url: https://uppababy.com/strollers/full-size/cruz-v3/james/
+  decision: "0005"
   specs:
     weight_lb: 26.5          # maker "Frame & Seat"; BabyGearLab table 26.5
     folded_in: [32.5, 22.5, 17]  # maker, with seat; 30.3 x 22.5 x 13.5 without
@@ -148,10 +170,11 @@
 - id: uppababy-vista-v3
   name: UPPAbaby Vista V3 (0303-VSO, US)
   category: stroller
-  status: candidate
+  status: rejected
   brand: UPPAbaby
   price_usd: 999.99
   vendor_url: https://uppababy.com/strollers/full-size/vista-v3/james/
+  decision: "0005"
   specs:
     weight_lb: 27.9          # BabyGearLab measured; maker 27.6 "Frame & Seat"
     folded_in: [33.8, 25.7, 16.3]  # maker, with seat; 32.3 x 25.7 x 11.3 without
@@ -190,10 +213,11 @@
 - id: uppababy-ridge-v2
   name: UPPAbaby Ridge V2 (1403-RDG, US)
   category: stroller
-  status: candidate
+  status: rejected
   brand: UPPAbaby
   price_usd: 699.99
   vendor_url: https://uppababy.com/insiders/ridge-v2/james/
+  decision: "0005"
   specs:
     weight_lb: 29.9          # BabyGearLab measured; maker 29.2 or 30
     folded_in: [36, 25.6, 19.5]  # maker
@@ -230,10 +254,11 @@
 - id: mockingbird-travel-stroller
   name: Mockingbird Travel Stroller (2026)
   category: stroller
-  status: candidate
+  status: shortlisted
   brand: Mockingbird
   price_usd: 399            # regular; $349 Black Friday 2026
   vendor_url: https://hellomockingbird.com/products/mockingbird-travel-stroller
+  decision: "0005"
   specs:
     weight_lb: 17.7          # maker; page's own table says 17.6; not measured
     folded_in: [21.5, 18, 10]  # maker
@@ -275,14 +300,16 @@
     - 2026-11-28-stroller-recall-check-method.md
     - 2026-11-28-non-uppababy-strollers-for-aria-v2.md
     - 2026-11-28-mockingbird-travel-stroller-usability.md
+    - 2026-11-29-stroller-return-policies.md
 
 - id: zoe-tour-v3
   name: Zoe Tour V3
   category: stroller
-  status: candidate
+  status: rejected
   brand: Zoe
   price_usd: 299
   vendor_url: https://zoebaby.com/products/zoe-tour-single-stroller
+  decision: "0005"
   specs:
     weight_lb: 14.5          # maker; same page also says "Only 13 pounds"; not measured
     folded_in: [26.75, 21.75, 10]  # maker, without belly bar
@@ -308,7 +335,7 @@
   cons:
     - "Misuse risk: two brake pedals, one per side; a [V3 reviewer](https://strollermom.com/stroller/zoe-strollers) and a [V3 owner](https://zoebaby.com/products/zoe-tour-single-stroller) flag it, and a [V2 tester](https://www.lucieslist.com/review/zoe-the-tour-stroller-review/) had the stroller roll when half-set."
     - "Misuse risk: the newborn wrap must be fastened or the leg-opening strangulation warning applies; the [manual](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_Manual.pdf?v=1781285525) names two different fastening points."
-    - "The [manual](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_Manual.pdf?v=1781285525) bans use on \"rough roads\", which conflicts with daily walks on rough ground."
+    - "The [manual](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_Manual.pdf?v=1781285525) bans use on \"rough roads\"; we do not need rough terrain (open question 8), but uneven city pavement may count."
     - "Does not stand when folded; carry strap is a $20 extra; basket only 10 lb ([usability note](../../research/notes/2026-11-28-zoe-tour-v3-usability.md))."
     - "No reviewer has tested an UPPAbaby seat on it; the canopy may need to come off one side with the car seat on ([adapter sheet](https://cdn.shopify.com/s/files/1/0251/0749/6994/files/Tour_V3_UPPAbaby_Adapter_Manual.pdf?v=1781483081))."
     - "Usability evidence is thin; the fuller reviews are of the Tour V2, a different version ([usability note](../../research/notes/2026-11-28-zoe-tour-v3-usability.md))."
@@ -326,10 +353,11 @@
 - id: mockingbird-single-3
   name: Mockingbird Single Stroller 3.0
   category: stroller
-  status: candidate
+  status: rejected
   brand: Mockingbird
   price_usd: 475
   vendor_url: https://hellomockingbird.com/products/mockingbird-stroller
+  decision: "0005"
   specs:
     weight_lb: 27            # maker
     folded_in: [34, 26, 16]  # maker spec list; FAQ says 33.5 x 25.5 x 16
