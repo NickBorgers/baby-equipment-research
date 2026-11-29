@@ -235,6 +235,16 @@ def test_write_tool_cannot_touch_stamps(clone, tool):
     assert hook(payload).returncode == 0
 
 
+def test_prose_mentioning_the_stamp_tool_is_not_a_stamp_write(clone):
+    # A PR body or commit message that describes the tool must not count as
+    # writing a stamp. It does not touch research files, so it is allowed.
+    command = (
+        "gh pr create --title t --body '- The fingerprint: `tools/verification.py` "
+        "hashes the changed files and writes a stamp.'"
+    )
+    assert bash(clone, command).returncode == 0
+
+
 def test_committing_a_stamp_is_allowed(clone):
     assert bash(clone, "git add .claude/verifications/ && git status").returncode == 0
 

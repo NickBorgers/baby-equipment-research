@@ -126,7 +126,9 @@ def gated_action(command: str) -> tuple[str, str | None] | None:
 
 def writes_stamp(command: str) -> bool:
     """True if the command records or forges a verification stamp."""
-    if re.search(r"verification\.py\b[^|;&\n]*\bstamp\b", command):
+    # The stamp subcommand comes right after the script name. Prose that
+    # mentions the script and the word "stamp" later must not match.
+    if re.search(r"verification\.py['\"]?\s+stamp\b", command):
         return True
     if STAMP_DIR not in command:
         return False
