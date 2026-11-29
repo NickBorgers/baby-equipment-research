@@ -87,7 +87,7 @@ The notes below and `research/open-questions.md` may list more.
 
 ## Notes
 
-- Fallback under [ADR 0004](../../decisions/0004-buy-the-uppababy-aria-v2.md) if the Aria V2 fails the Model Y test install.
+- Fallback under [ADR 0004](../../decisions/0004-buy-the-uppababy-aria-v2.md) if the Aria V2 fails the Model Y test install. With the Aria V2 bought in the Minu V3 bundle, this now means buying a second seat (open question 52).
 - Expiry depends on the manual revision printed for the unit: 7 years ([rev. 250529](https://back.prod.uppababy.com/media/a7/fb/b5/1752587108/1003-MSA-US_MesaV3Manual-EN_250529.pdf)) or 10 years ([rev. 251226](https://back.prod.uppababy.com/media/eb/4b/cc/1767623777/US-EN_1003-MSA_MesaV3Manual_251226.pdf)); check the label.
 - BabyGearLab's [2023 V2 test](https://www.babygearlab.com/reviews/vehicle-safety/infant-car-seat/uppababy-mesa-v2) found the level indicator narrow and hard to read; its [2026 V3 test](https://www.babygearlab.com/reviews/vehicle-safety/infant-car-seat/uppababy-mesa-v3) found it forgiving.
 - No CPST hands-on review of V3 daily use exists ([mesa-v3 usability note](../../research/notes/2026-11-27-uppababy-mesa-v3-usability.md)).

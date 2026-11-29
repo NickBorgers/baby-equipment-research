@@ -47,13 +47,15 @@ older Minu adapters do not fit the V3.
 
 ## What follows (inference)
 
-- The Aria V2 is already chosen (ADR 0004), so opening its box costs
-  nothing: we keep it either way. The stroller and adapters are what may go
-  back.
+- The Aria V2 is already chosen (ADR 0004), so we expect to keep it. But
+  ADR 0004 plans a test install in our car, with the Mesa V3 as fallback.
+  Once its box is opened, that fallback means buying a second seat, not a
+  swap (open question 52).
 - The Minu V3 + Aria V2 bundle puts the car seat and the stroller in one
   purchase. UPPAbaby.com, Babylist and Nordstrom take back car seats only
   unopened; Target may refuse opened items.
-  Buying the three items separately keeps the stroller returnable.
+  Buying the three items separately, the stroller from Nordstrom, might
+  keep the stroller returnable, at Nordstrom's discretion.
 - Nordstrom is the only UPPAbaby seller found that accepts opened strollers
   by stated policy, and that acceptance is discretionary.
 
@@ -64,8 +66,8 @@ older Minu adapters do not fit the V3.
   condition; including all parts, accessories, manuals, product tags, and
   in original UPPAbaby branded packaging".
 - **Low:** Target's and Babylist's terms (snippet only).
-- **Medium:** that Nordstrom will accept a tried Minu V3. The policy is
-  case by case.
+- **Low:** that Nordstrom will accept a tried Minu V3. This is an
+  inference from a policy that says "case by case".
 - **Not checked:** Amazon, Pottery Barn Kids, Crate & Kids, local stores;
   Nordstrom's price for the V3 adapters.
 

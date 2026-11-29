@@ -1,0 +1,57 @@
+{
+  "fingerprint": "00fb51748175682cf5ccf1a21b635fbf8d7224936e5e3c86632487b5d2587d6f",
+  "verdict": "pass",
+  "verified_by": "research-verifier",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T04:24:31+00:00",
+  "branch": "research-verification-gate",
+  "base": "305aaedf69a569c16460814f7ec2b917107c6934",
+  "files": [
+    {
+      "path": "candidates/items/car-seat.yaml",
+      "sha256": "636a3b3bf822d6d34ffeda07fe93729c5c70ef5282c2abb110839fc5e9dfdb1c"
+    },
+    {
+      "path": "candidates/items/stroller.yaml",
+      "sha256": "402fda61e1736a1f0e8793855a4ea9333b5f0d6874dde4ed489198d83077cdf3"
+    },
+    {
+      "path": "decisions/0005-buy-the-uppababy-minu-v3.md",
+      "sha256": "1973d7ddeb03d6a5d93a7b80ea50ebd6f667bc43c6a1835578479041831bdbd8"
+    },
+    {
+      "path": "docs/products/uppababy-mesa-v3.md",
+      "sha256": "26a3d2cfca3ea3776d98ec0fb4c8e54c03d33dda812c9ad67b662b8aabb8a00a"
+    },
+    {
+      "path": "docs/products/uppababy-minu-v3.md",
+      "sha256": "446a2c3f3bfef443ef834fbaa8d7c53eda25a98bb91f9e924b0cdf5e02a02f21"
+    },
+    {
+      "path": "research/notes/2026-11-28-uppababy-minu-v3-usability.md",
+      "sha256": "ba133ff7d3f9663e92137878de3b5b621697bbc298ebdb614093995e2a0080d2"
+    },
+    {
+      "path": "research/notes/2026-11-29-stroller-return-policies.md",
+      "sha256": "ea371d1970b564d97ce37723cc3deaf7b4faf5aadf6f4142f1accb9d97359b17"
+    },
+    {
+      "path": "research/notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md",
+      "sha256": "6d9cac9915c256b71605938b05361269fc159ad9cf27b8d5ed1fb04bba36d097"
+    },
+    {
+      "path": "research/notes/2026-11-29-uppababy-minu-v3-ratings.md",
+      "sha256": "c5a7696d12b0c516957b44d346c533b7229ad206e8f6ee02438fa7438693eab5"
+    },
+    {
+      "path": "research/open-questions.md",
+      "sha256": "a97da0db2f3c5b3068850a9284f103a7cd3280195ee73349da961863f5c42dde"
+    }
+  ],
+  "findings": {
+    "blocking": 0,
+    "advisory": 4
+  },
+  "spot_checked": "not spot-checked: every claim could be settled from the repo's notes, which quote their sources; no claim turned on an external page",
+  "report": "VERDICT: PASS\nFingerprint: 00fb51748175682cf5ccf1a21b635fbf8d7224936e5e3c86632487b5d2587d6f\nFiles reviewed: candidates/items/car-seat.yaml, candidates/items/stroller.yaml, decisions/0005-buy-the-uppababy-minu-v3.md, docs/products/uppababy-mesa-v3.md, docs/products/uppababy-minu-v3.md, research/notes/2026-11-28-uppababy-minu-v3-usability.md, research/notes/2026-11-29-stroller-return-policies.md, research/notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md, research/notes/2026-11-29-uppababy-minu-v3-ratings.md, research/open-questions.md (+ 11 related files read: AGENTS.md, ADR 0001, ADR 0004, 213a note, Zoe note, Mockingbird note, full-size note, specs note, categories/stroller/README.md, categories/car-seat/README.md, previous FAIL stamp c99b75...)\nSpot checks: not spot-checked: every claim could be settled from the repo's notes, which quote their sources; no claim turned on an external page\n\nAll five earlier blocking findings are fixed:\n- ADR 0005 and open question 52 now require UPPAbaby's confirmation for the production period, which matches the 213a note (lines 106-109 and 194-195).\n- The returns note now calls Nordstrom \"discretionary\".\n- Open question 52 names the sellers.\n- The bundle note labels the Cruz/Vista finding snippet only, low, in both Findings and Confidence.\n- The Minu note now points to the home test.\n\nChecked fresh:\n- Rationale 1 weights: Zoe 14.5 \"Net Weight\", Mockingbird 17.7 on the maker's page, Minu 16.7 from the maker and measured by BabyGearLab, Kona 22 lb and Ridge 29.2/30 lb from the maker.\n- \"Rated highly\" pro: matches the ratings note.\n- The ADR 0004 fallback and test-install wording.\n- The 2026-12-05 date: sourced to the Federal Register, and open question 24 is now cited.\n- The \"Manufactured in\" label: in the 213a note, line 99.\n- The amendment is dated and leaves the decision unchanged, so rule 3 is not broken.\n- Privacy: no new household details.\n\nBlocking findings\nNone.\n\nAdvisory findings\n1. research/open-questions.md, item 52 \u2014 2 Confidence calibration (labelling)\n   Claim: \"UPPAbaby.com, Babylist (snippet only) and Nordstrom take car seats back only unopened, and Target may refuse opened items\"\n   Problem: Target's terms are also a snippet (returns note line 24 and its Confidence section). ADR 0005 labels both (\"Babylist and Target from snippets only\").\n   Fix: \"and Target (snippet only) may refuse opened items\".\n\n2. research/notes/2026-11-29-uppababy-minu-v3-aria-v2-bundle.md front matter \u2014 2 Confidence calibration\n   Claim: \"confidence: high\"\n   Problem: The Cruz V3/Vista V3 bundle finding is now Low. It is a side point, not the note's answer: price, contents and claims are High from the maker's page. So high overall is defensible. A line in Confidence saying the overall label covers the bundle page itself would make that explicit. The same Findings bullet also cites \"(Kona note)\" with no link and no filename.\n\n3. candidates/items/car-seat.yaml, uppababy-aria-v2 notes \u2014 4 Staleness\n   Problem: The Mesa V3 notes now point to open question 52, but the Aria V2 notes do not. They do not mention that the seat came in the bundle, that the Mesa fallback now means a second purchase, or the pending unit check (the \"Manufactured in\" label, and UPPAbaby's confirmation if the unit was made before 2026-12-05). ADR 0005 says to record the month and year there. A pointer now (\"Bought in the Minu V3 bundle; unit 213a check and fallback: open question 52\") would keep the product page in step with the ADR.\n\n4. research/notes/2026-11-29-uppababy-minu-v3-ratings.md:93-94 \u2014 wording\n   Claim: \"Read before opening the boxes, since a return after opening may not be possible (ADR 0005), so a common failure can be checked at home.\"\n   Problem: Two clauses run on. The content is accurate. Clearer: \"Read them before opening the boxes, so the home test can look for common failures; a return after opening may not be possible (ADR 0005).\"\n"
+}

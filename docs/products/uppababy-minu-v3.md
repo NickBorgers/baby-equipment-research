@@ -37,7 +37,7 @@ Selected under [ADR 0005](../../decisions/0005-buy-the-uppababy-minu-v3.md) as o
 
 ## Pros
 
-- Top-rated by two independent labs: BabyGearLab's Best Overall Travel Stroller (#1 of 12, score 81, 2026-09-28) and Consumer Reports' 2026 Top Pick for lightweight strollers, safety 5/5 ([ratings note](../../research/notes/2026-11-29-uppababy-minu-v3-ratings.md)).
+- Rated highly by two independent labs: BabyGearLab's Best Overall Travel Stroller (#1 of 12, score 81, 2026-09-28) and Consumer Reports' 2026 Top Pick for lightweight strollers, safety 5/5 ([ratings note](../../research/notes/2026-11-29-uppababy-minu-v3-ratings.md)).
 - Toddler seat approved from birth to 50 lb with no add-on ([US manual 250127](https://back.prod.uppababy.com/media/d6/b5/0a/1745851419/0803-MIN-NA-CN_MinuV3_Manual_250127.pdf)).
 - Lightest and smallest folded of the UPPAbaby line, 16.7 lb ([maker](https://uppababy.com/strollers/lightweight/minu-v3/james/) and [BabyGearLab](https://www.babygearlab.com/reviews/getting-around/travel-stroller/uppababy-minu-v3)).
 - Smooth on pavement and up curbs; CR maneuverability 5/5 ([usability note](../../research/notes/2026-11-28-uppababy-minu-v3-usability.md)).
