@@ -46,7 +46,7 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   the house; storage is "a non issue", so `home.stroller_storage_limited:
   false` drops the storage check. Steps at the entry were not stated.
 
-- [ ] **6. Bedside floor space and mattress-top height** — for the
+- [x] **6. Bedside floor space and mattress-top height** — for the
   bassinet. Known 2026-11-27: a queen mattress on an upholstered platform
   frame that sticks out past the mattress, forming a ledge (see item 19).
   Still needed, by tape measure: the floor space beside the bed, the
@@ -55,6 +55,17 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   the frame. (`home.bedside_space_in`, `home.bed_top_height_in`,
   `home.bed_ledge_out_in`, `home.bed_ledge_drop_in`,
   `home.bed_ledge_top_height_in`, `home.bed_frame_floor_gap_in`)
+  **Answered 2026-12-01 (Nick):** floor space about 64 × 64 in (a bedside
+  table stands near the headboard); mattress top 28.5-30 in, because the bed
+  is tilted on purpose, head end higher (fixed, not an adjustable base);
+  ledge 6 in wide, 12 in high, padded and soft; mattress top 16.5-18 in
+  above the ledge; the frame sits flat on the floor, but the ledge curves
+  under, so a thin foot can reach about 4 in under it and even a thick
+  foot about 2 in (`home.bed_ledge_undercut_in`). Because the side is
+  curved, reach depends on foot thickness. The fit check now treats a
+  height span as fitting only if a maker's range covers both ends. The one
+  remaining measurement, the mattress height with an adult lying at the
+  edge, moved to item 59.
 
 - [ ] **7. Budget for each category** — or a total. (`budget_usd`)
   Stroller, 2026-11-28 (Nick): budget is "largely a non-issue", so price
@@ -119,10 +130,23 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   Split off as still open: item 24 (pending petition) and NHTSA ease-of-use
   ratings and car seat expiry norms (item 26).
 
-- [ ] **15. Bassinets: the CPSC bassinet standard.** Confirm from CPSC what
+- [x] **15. Bassinets: the CPSC bassinet standard.** Confirm from CPSC what
   the mandatory bassinet/cradle standard is (16 CFR 1218, which incorporates
   ASTM F2194), what it covers for bedside sleepers, and AAP safe-sleep
   guidance that applies to bassinet choice.
+  **Answered 2026-12-01**
+  ([note](notes/2026-12-01-bassinet-bedside-sleeper-standards.md)):
+  bassinets, 16 CFR 1218 = ASTM F2194-25, mandatory since 2026-02-21;
+  bedside sleepers, 16 CFR 1222 = ASTM F2906-23, mandatory since
+  2023-08-05, and a bedside sleeper must also meet 1218. The bedside rule
+  requires a means to secure it to the adult bed, a gap of at most ½ in
+  when installed (1 in under a 25 lb push), and the lowered rail at or
+  below the mattress, within the bed height range the maker states. No
+  public text mentions platform beds or ledges. AAP (2022 statement,
+  still current): room-share on a separate infant surface, never
+  bed-share, firm flat surface, nothing soft; no stance on bedside sleepers
+  as such. Split off: item 53 (ASTM text) and item 54 (pending bassinet
+  rule).
 
 - [x] **16. Strollers: the stroller standard.** Confirm the mandatory CPSC
   stroller/carriage standard (16 CFR 1227 / ASTM F833) and what it covers.
@@ -145,6 +169,11 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   Recalls API, queried in six fields, plus the cpsc.gov listing for the
   days the API lags. Still open: whether the flat-file and API searches are
   accepted as equal to the official per-model lookups.
+  Bassinet side, 2026-12-01
+  ([note](notes/2026-12-01-bassinet-recall-check.md)): the same CPSC
+  method run for the four live bassinet candidates' brands and the
+  rejected ones; no recall of a current model. Arm's Reach's 2011 recall
+  covered Original and Universal models made 1997-2001.
 
 - [ ] **18. Travel-system compatibility sources.** Find where each
   manufacturer publishes its car seat compatibility and adapter charts, so
@@ -185,6 +214,39 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   (item 6). If no bedside model fits safely, that points to a freestanding
   bassinet instead. This may need a new fit check once the requirements
   are known.
+  **Bed measured 2026-12-01** (item 6): a bedside sleeper here must reach
+  about 6 in across a soft ledge at 28.5-30 in, while its base clears or
+  straddles a 12 in high padded step. Feet cannot slide under the frame;
+  only a curved pocket at floor level exists: about 4 in for a thin foot,
+  about 2 in for a thick one. The mattress slopes along
+  its length, so check that the bassinet still sits flush, with no gap, at
+  the point where it meets a tilted mattress.
+  **First research round 2026-12-01**
+  ([Versatile](notes/2026-12-01-arms-reach-versatile-co-sleeper.md),
+  [other bedside sleepers](notes/2026-12-01-bedside-sleepers-platform-beds.md),
+  [freestanding](notes/2026-12-01-freestanding-bassinets.md)). No bedside
+  model has a maker statement that covers our ledge. Current HALO 2-in-1,
+  babybay and Baby Delight manuals (and the Arm's Reach Clear-Vue's) label
+  a bed whose frame sticks out past the mattress "UNACCEPTABLE"; those are
+  recorded as rejected, as is the Chicco Close to You (needs 5 in under the
+  bed). The Arm's Reach Versatile is the only sleeper found whose maker
+  names beds "with a frame that sticks out" (HALO calls its 2-in-1
+  "platform" compatible, but its manual rejects such a frame). Arm's Reach
+  publishes no reach, foot size or strap
+  routing for a ledge, its 21-30 in settings top out at our head end, its
+  nest must be level on our tilted bed, and its only manual found (2017)
+  claims the bassinet standard, not the bedside sleeper rule (item 55).
+  The HALO BassiNest 4.0 swivels over the bed instead. Its legs need 1.5
+  in under the bed, which our floor-level frame offers only in the curved
+  undercut, and its sleep area's bottom tops out at 28.75 in, between our
+  foot and head ends. Inference: if the nest's underside must clear the
+  mattress top, it passes over only near our foot end; HALO's page says
+  "up to 29”" and "up to 30”", and how that squares with 28.75 in is
+  unknown. Ledge fit unknown (item 56). Freestanding
+  fallbacks: BabyBjörn Cradle and Chicco LullaGo Anywhere, both far below
+  the mattress top. The fit check does not test the ledge; a new check is
+  proposed in item 57. Still open here: whether any bedside setup is safe
+  on this bed at all.
 
 - [x] **20. Does "travel" include flying?** Answered 2026-11-27 (Nick):
   **yes.** So the stroller's fold size (overhead bin or gate check) and
@@ -559,3 +621,61 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   period are certified to 213a (ADR 0001;
   [213a note](notes/2026-11-27-fmvss-213a-status-and-infant-seats.md)).
   Household to answer.
+
+## Raised by the bassinet round (2026-12-01)
+
+- [ ] **53. The ASTM bassinet and bedside sleeper texts.** F2194-25 and
+  F2906-23 are behind ASTM's paywall. Not known: the exact attachment and
+  gap test, whether makers must state a bed height range or mattress
+  thickness, the full bedside warning label, and whether the "frame not
+  in-line, unacceptable" diagram several manuals share comes from the
+  standard ([note](notes/2026-12-01-bassinet-bedside-sleeper-standards.md)).
+
+- [ ] **54. Did CPSC finalize the 2024 bassinet rule?** The August 2026
+  agenda put a final-rule briefing package at October 2026. The proposal
+  floated a 27 in minimum rail height and asked about bedside sleepers for
+  low beds ([note](notes/2026-12-01-bassinet-bedside-sleeper-standards.md)).
+
+- [ ] **55. Ask Arm's Reach about the Versatile and our ledge.** The
+  current (7100-RU2) manual; how far the nest reaches past the retracted
+  feet; foot height and thickness (our undercut takes about 2-4 in); what
+  the 21-30 in marks measure; how to route the strap and plate on a
+  platform frame with a 6 in soft ledge; whether a level nest is safe
+  against a tilted mattress; whether the unit is certified to 16 CFR 1222;
+  whether the strap set is in the box
+  ([note](notes/2026-12-01-arms-reach-versatile-co-sleeper.md)).
+
+- [ ] **56. HALO BassiNest 4.0 geometry.** HALO's
+  [dimension image](https://www.halosleep.com/cdn/shop/files/HALO_BassiNest_Swivel_Sleeper_4.0_Signature_5244_Carousel_Image_6.jpg) gives "Legs require 1.5" clearance under bed" and
+  "Height to bottom of sleep area 20.5" -28.75"". Still unknown: whether
+  the 1.5 in is a gap height, how far the legs must go under the bed, the
+  nest length and post position, and so whether the nest reaches our
+  mattress across the 6 in ledge with its legs in our 2-4 in undercut. The
+  28.75 in maximum is 0.25 in above our foot end and 1.25 in below our head
+  end. Inference: if the nest's underside must clear the mattress top, it passes over only near our foot end. HALO's page says it works with beds "up to 29”" and "up to 30”"; how that squares with the 28.75 in figure is unknown. Ask HALO which figure governs. A store
+  visit with a tape measure, or HALO support, would settle it
+  ([note](notes/2026-12-01-bedside-sleepers-platform-beds.md)).
+
+- [ ] **57. A ledge fit check.** `tools/fit.py` compares only floor space
+  and mattress height, so a bedside model can read "fits" on height while
+  the ledge makes it unsafe. Proposed: bassinet specs for the reach past
+  the base (`bedside_reach_in`), the under-bed foot room needed
+  (`underbed_clearance_in`) and whether the manual allows a frame that
+  sticks out (`frame_overhang_ok`), compared with `home.bed_ledge_out_in`,
+  `home.bed_ledge_undercut_in` and `home.bed_frame_floor_gap_in`. Not built
+  yet: no maker publishes the reach figure.
+
+- [ ] **58. Bassinet usability evidence.** No independent hands-on review
+  of the Versatile or the HALO 4.0 was read, and only old or retailer
+  reviews of the LullaGo Anywhere. Wirecutter blocked every tool, and the
+  CR proxy showed scores on list pages only. The "What to judge" rows on
+  staying flush, cleaning and daily friction are largely unanswered
+  ([freestanding note](notes/2026-12-01-freestanding-bassinets.md)).
+
+- [ ] **59. Mattress height with an adult lying at the edge.** Split from
+  item 6 on 2026-12-01. It is not recorded whether the 28.5-30 in
+  mattress top was measured with the mattress pressed down.
+  A bedside sleeper's rail must stay at or below the mattress top
+  ([standards note](notes/2026-12-01-bassinet-bedside-sleeper-standards.md)),
+  so the compressed height at the edge matters too. Household to measure.
+  (`home.bed_top_height_in`)

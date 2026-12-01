@@ -205,9 +205,24 @@ def bassinet_bed_height(bassinet: dict, home: dict) -> Check | None:
         (f"{bassinet['id']} specs.fits_bed_height_in", bounds),
         ("household home.bed_top_height_in", bed),
     ])
-    outcome = UNKNOWN if attach is None else within_range(bed, bounds)
-    return Check(bassinet["id"], "adult bed height", outcome, "bed height vs. maker's range",
-                 missing)
+    outcome = UNKNOWN if attach is None else _bed_within(bed, bounds)
+    detail = "bed height vs. maker's range only; a ledge or frame overhang is not checked"
+    return Check(bassinet["id"], "adult bed height", outcome, detail, missing)
+
+
+def _bed_within(bed, bounds) -> str:
+    """Bed height may be one number or a [low, high] span (a tilted mattress).
+
+    A span fits only if the maker's range covers both ends. We do not know
+    exactly where along the bed the bassinet will sit, so both ends must work.
+    """
+    if isinstance(bed, list):
+        results = {within_range(end, bounds) for end in bed}
+        for outcome in (NO_FIT, UNKNOWN):  # one end failing is a no-fit, known or not
+            if outcome in results:
+                return outcome
+        return FITS
+    return within_range(bed, bounds)
 
 
 def car_seat_width(seat: dict, vehicle: dict) -> Check:
