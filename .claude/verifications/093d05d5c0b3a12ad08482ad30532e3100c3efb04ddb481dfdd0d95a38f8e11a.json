@@ -1,0 +1,97 @@
+{
+  "fingerprint": "093d05d5c0b3a12ad08482ad30532e3100c3efb04ddb481dfdd0d95a38f8e11a",
+  "verdict": "pass",
+  "verified_by": "research-verifier",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-01T04:42:46+00:00",
+  "branch": "bassinet-research",
+  "base": "2a799cd9379ce170af5646afa438609eb4834af4",
+  "files": [
+    {
+      "path": "candidates/items/bassinet.yaml",
+      "sha256": "f06bb901491e2704373a986839baeff79f9e75d44906e87939103064510ed711"
+    },
+    {
+      "path": "categories/bassinet/README.md",
+      "sha256": "bd89828f3b31864995a431758319157793c5d5de48067453dd26a53bfbc3cba2"
+    },
+    {
+      "path": "docs/COMPARISON.md",
+      "sha256": "b442883357f6b59969c7e5e4b24595ede85e0c12d5ef935e1946f9991b28053b"
+    },
+    {
+      "path": "docs/FIT.md",
+      "sha256": "fff6611af2532263172d8a344fc1a2dc118ba216afb1ad6f2b835ecab5097e71"
+    },
+    {
+      "path": "docs/products/README.md",
+      "sha256": "be3d131e6c79209ed39a6f6e213fd2b8b8327a374ecc2a636223f5f62b3e9b5d"
+    },
+    {
+      "path": "docs/products/arms-reach-versatile-co-sleeper.md",
+      "sha256": "ab18e4fb332c145c5459b65755ee1e3a7a697b2af71762f1666fea03da3ca405"
+    },
+    {
+      "path": "docs/products/baby-delight-beside-me-dreamer.md",
+      "sha256": "8cbb8b9447e5978f7133df0c6d941ed736ee6e5745e80e72add02c024ca10450"
+    },
+    {
+      "path": "docs/products/babybay-maxi-tall.md",
+      "sha256": "28e88ee164a1b4af99912369538041e5ccfefe306d8d317b7ee11cbb33f43a4a"
+    },
+    {
+      "path": "docs/products/babybjorn-cradle.md",
+      "sha256": "8ba1ae232dab5fe55ff1f821970b5cdb376700eedf6c919bf68c9079a096a3a8"
+    },
+    {
+      "path": "docs/products/chicco-close-to-you.md",
+      "sha256": "1df164a768c8843dcb041941caf90f677b3750214f92d6a83d71ca9a11dbb507"
+    },
+    {
+      "path": "docs/products/chicco-lullago-anywhere.md",
+      "sha256": "4b51499bccec0a0a00a049f206fc6ee4ba0251b4326cd4de603d84332eaf2b5e"
+    },
+    {
+      "path": "docs/products/halo-2-in-1-bedside-sleeper.md",
+      "sha256": "e22a73c8be3b6c37e94eac83b198dc2a0a7739ba86c82596adc6f45c97436098"
+    },
+    {
+      "path": "docs/products/halo-bassinest-swivel-4-0.md",
+      "sha256": "ecb5c3e443852b84b90c369cc5890225e7334f82ded401a9507c019a8ddb1518"
+    },
+    {
+      "path": "household/household.yaml",
+      "sha256": "7247ac086fa9a4c43d73dd5abfc2ba9f548b6e92575f9f0d36ddc9afcc4d9f29"
+    },
+    {
+      "path": "research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md",
+      "sha256": "7f8a853f9efd3061e66de4526123ce5fece09b4a984e5b430dc85b886b3fd3e8"
+    },
+    {
+      "path": "research/notes/2026-12-01-bassinet-bedside-sleeper-standards.md",
+      "sha256": "8257576208f9ae08af596c28ee6dcd3055280692f3c3306a5e5fb5feecd2d7a0"
+    },
+    {
+      "path": "research/notes/2026-12-01-bassinet-recall-check.md",
+      "sha256": "dce5175ee3c7635d05fcd00aead0921e57f70169e8e4366402c46e7fbf91aa8b"
+    },
+    {
+      "path": "research/notes/2026-12-01-bedside-sleepers-platform-beds.md",
+      "sha256": "4847d53c2d37f00306c69d74f9bafaba87f413faeef55a66b2665c31938151a4"
+    },
+    {
+      "path": "research/notes/2026-12-01-freestanding-bassinets.md",
+      "sha256": "2bc8b99a810610034aaf595e45c6c141eeed9818bb1a969463dc7788afb39c42"
+    },
+    {
+      "path": "research/open-questions.md",
+      "sha256": "48c85edfbefcac108826741f38a8c21f5aeb819d84816167db9f6337d55d46a8"
+    }
+  ],
+  "findings": {
+    "blocking": 0,
+    "advisory": 2
+  },
+  "spot_checked": "not spot-checked: the only content changed since the PASS at 5a44cf5f is four one-line edits that are checked against the notes. That PASS already spot-checked the BabyGearLab review.",
+  "report": "VERDICT: PASS\nFingerprint: 093d05d5c0b3a12ad08482ad30532e3100c3efb04ddb481dfdd0d95a38f8e11a\nFiles reviewed: candidates/items/bassinet.yaml, categories/bassinet/README.md, docs/COMPARISON.md, docs/FIT.md, docs/products/README.md, docs/products/{arms-reach-versatile-co-sleeper, baby-delight-beside-me-dreamer, babybay-maxi-tall, babybjorn-cradle, chicco-close-to-you, chicco-lullago-anywhere, halo-2-in-1-bedside-sleeper, halo-bassinest-swivel-4-0}.md, household/household.yaml, research/notes/2026-12-01-{arms-reach-versatile-co-sleeper, bassinet-bedside-sleeper-standards, bassinet-recall-check, bedside-sleepers-platform-beds, freestanding-bassinets}.md, research/open-questions.md (+ 3 related files read: research/notes/2026-11-29-stroller-return-policies.md, decisions/0005-buy-the-uppababy-minu-v3.md, prior stamp 5a44cf5f...)\nSpot checks: not spot-checked: the only content changed since the PASS at 5a44cf5f is four one-line edits that are checked against the notes. That PASS already spot-checked the BabyGearLab review.\n\nScope and method\n- The base moved from 305aaed to 2a799cd when the verification-gate PR merged, so the stroller and car-seat files are out of scope now.\n- I hashed every in-scope file against stamp 5a44cf5f. 16 of 20 are byte-identical. The other 4 (bassinet.yaml, the HALO 4.0 page, the bedside note, open-questions.md) match the stamp's hashes in commit 4088b31. Each differs from it by exactly one line in the working tree. So the only new content to review is the four edits. The rest stands on the earlier PASS.\n- make check passes, so the generated HALO page matches the YAML.\n\nThe four edits\n1. OQ52, \"Target (snippet only) may refuse opened items\". Correct. The returns note lists the Target page as \"(snippet only)\" and rates \"Target's and Babylist's terms (snippet only)\" as Low. This fixes advisory 3 from the earlier PASS.\n2. Bedside note, Open questions, now adds \"which figure governs: the image's 28.75 in or the page's 29/30 in\". This matches the note's geometry row (\"up to 29\u201d\" / \"up to 30\u201d\", \"20.5\" -28.75\"\") and its Confidence section. It also matches OQ56, \"Ask HALO which figure governs.\" This fixes advisory 1.\n3. HALO 4.0 cons[1]: the stray full stop is gone in both the YAML and the generated page. This fixes advisory 2.\n4. HALO 4.0 cons[1] now opens \"Height fit is unknown\". This is weaker than before and true to the sources. The 28.75 in image figure and the \"up to 29\u201d/30\u201d\" page figures conflict, and the note labels that conflict Low and unresolved. The numbers 0.25 and 1.25 are still right (28.75-28.5, 30-28.75).\n\nBlocking findings\nNone.\n\nAdvisory findings\n1. categories/bassinet/README.md, \"Candidates\", and research/notes/2026-12-01-bedside-sleepers-platform-beds.md:156 (geometry row) \u2014 check 3, internal consistency (wording)\n   Claim: \"(ledge fit unknown; its legs go under the bed and its height is marginal)\" and \"| HALO 4.0 | marginal: the sleep area's bottom reaches at most 28.75 in, ...\"\n   Problem: the con now says \"Height fit is unknown\". \"Marginal\" is a fair summary of the numbers (0.25 in above the foot end, 1.25 in below the head end) and does not contradict \"unknown\", so this is not misleading. The README and the note now use different words from the candidate for the same point, though.\n   Fix (optional): \"its height fit is unknown\" in the README, and \"unknown (marginal): ...\" in the note row.\n\n2. research/notes/2026-12-01-bedside-sleepers-platform-beds.md:200 \u2014 formatting\n   Claim: \"under the bed, nest size, post position, minimum bed height, and which figure governs: the image's 28.75 in or the page's 29/30 in. Ask HALO, or measure in\"\n   Problem: the new text was added without rewrapping, so this line is much longer than the lines around it. Cosmetic only.\n"
+}

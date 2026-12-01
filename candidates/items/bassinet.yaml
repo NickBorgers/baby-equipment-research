@@ -1,4 +1,217 @@
 # Standalone sleep bassinet candidates. See categories/bassinet/README.md and
-# candidates/schema.yaml. Empty until the first research round — every entry
-# needs a research note first.
-[]
+# candidates/schema.yaml. First round 2026-12-01: bedside sleepers checked
+# against our platform bed's 6 in ledge (open question 19), plus freestanding
+# bassinets as the fallback. Nothing is shortlisted: no bedside model has a
+# maker statement that covers our ledge, and usability evidence is thin.
+#
+# The fit check compares only floor space and mattress height. It does NOT
+# test the ledge. A bed-height "fits" is not a ledge fit; read each item's
+# notes.
+
+- id: arms-reach-versatile-co-sleeper
+  name: Arm's Reach Versatile Co-Sleeper (7100-RU2, 2026 listing)
+  category: bassinet
+  status: candidate
+  brand: Arm's Reach
+  price_usd: 250
+  vendor_url: https://www.armsreach.com/products/versatile-co-sleeper
+  decision: null
+  specs:
+    footprint_in: [36, 28.5]       # maker; 36 x 24 with the feet retracted
+    fits_bed_height_in: [21, 30]   # product page's stepped settings; it also says "20" to 30""; FAQ and guide disagree
+    max_child_lb: null             # 18 lb in the 2017 manual only; page gives none
+    bedside_attach: true
+  safety:
+    standards: []                  # 2017 manual: ASTM F2194 only; no 16 CFR 1222 claim seen
+    recalls: []
+    checked_on: "2026-12-01"
+  pros:
+    - "The only sleeper found whose maker names beds \"with a frame that sticks out\": \"For Platform beds, or any bed with a frame that sticks out … The Versatile will work for you\" ([Arm's Reach guide](https://www.armsreach.com/pages/choosing-the-right-sleeper)). HALO says its 2-in-1 fits \"platform\" frames, but its manual rejects a frame that sticks out ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md))."
+    - "Height sets in 1 in steps, 21 to 30 in ([product page](https://www.armsreach.com/products/versatile-co-sleeper)). The 2017 manual's option of resting the nest on the adult bed needs the feet slid under it, which our floor-level frame rules out ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md))."
+    - "Also works freestanding ([Arm's Reach guide](https://www.armsreach.com/pages/choosing-the-right-sleeper))."
+  cons:
+    - "Misuse risk: the nest must be level and both brackets at the same height (\"NEVER USE this product with two different side heights or creating an incline\"; 2017 manual, the current unit may differ). Our mattress is tilted on purpose, so a level nest may meet it at one end only ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md))."
+    - "Misuse risk: in bedside mode the strap must pass through the mattress to an anchor plate, with no more than a ½ in gap. Whether it can hold the nest snug across a soft 6 in ledge is unknown ([assembly page](https://www.armsreach.com/pages/assembly-instructions))."
+    - "No published reach past the retracted feet, foot height or thickness, so the fit across our ledge cannot be checked on paper ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md))."
+    - "Our mattress top (28.5-30 in) is at the very top of its 21-30 in range, and the maker does not say what the 30 in mark measures ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md))."
+    - "No current manual online (the site links the Clear-Vue manual); the 2017 manual claims only the bassinet standard, ASTM F2194, not the bedside sleeper rule ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md), [standards note](../../research/notes/2026-12-01-bassinet-bedside-sleeper-standards.md))."
+    - "No independent hands-on review found; a 2017 magazine reviewer called it \"bulky to move\" ([Pregnancy & Newborn](https://www.pnmag.com/gear-reviews/travel-beds-play-yards/arms-reach-co-sleeper-versatile-bassinet/)), and a 2026 owner called it \"very unlevel\" ([Babylist](https://www.babylist.com/gp/arm-s-reach-versatile-bassinet/15371/41398))."
+  notes: |
+    - Ledge fit: unknown. The maker says platform beds suit it but publishes no ledge geometry. Questions for Arm's Reach are in the [Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md) and [open question 19](../../research/open-questions.md).
+    - The bed-height fit check reads 21-30 in, the product page's height settings ("21", 22", … 30""). The same page also says "Fits adult bed mattresses with heights from 20" to 30"". The maker's FAQ says "For a bed higher than 30”, the VERSATILE works", and its guide says 16-24 in ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md)).
+    - The strap and plate are listed as optional on the product page but shown as included in a product image ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md)).
+    - CPSC recall 11-187 (2011) covered Arm's Reach Original and Universal models made 1997-2001, not the Versatile ([recall note](../../research/notes/2026-12-01-bassinet-recall-check.md)).
+  research_notes:
+    - 2026-12-01-arms-reach-versatile-co-sleeper.md
+    - 2026-12-01-bassinet-bedside-sleeper-standards.md
+    - 2026-12-01-bedside-sleepers-platform-beds.md
+    - 2026-12-01-bassinet-recall-check.md
+
+- id: halo-bassinest-swivel-4-0
+  name: HALO BassiNest Swivel Sleeper 4.0 (Signature / Air)
+  category: bassinet
+  status: candidate
+  brand: HALO
+  price_usd: 279.99
+  vendor_url: https://www.halosleep.com/products/bassinest-4-0-signature
+  decision: null
+  specs:
+    footprint_in: [32.75, 32.75]   # base, maker
+    fits_bed_height_in: null       # page: "up to 29”" and "up to 30”"; image: 20.5-28.75 in to sleep-area bottom; no bed range
+    max_child_lb: 20
+    bedside_attach: true           # stands beside the bed, nest swivels over it; no strap
+  safety:
+    standards: [ASTM F2194 (edition not stated)]
+    recalls: []
+    checked_on: "2026-12-01"
+  pros:
+    - "Does not strap to the bed: the nest swivels from a base beside it. Inference: if it could reach over the mattress, the ledge would not create a strap gap ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md))."
+    - "Four legs on a centre post ([HALO dimension image](https://www.halosleep.com/cdn/shop/files/HALO_BassiNest_Swivel_Sleeper_4.0_Signature_5244_Carousel_Image_6.jpg))."
+  cons:
+    - "Its legs are meant to go under the bed: \"Legs require 1.5\" clearance under bed\" ([HALO dimension image](https://www.halosleep.com/cdn/shop/files/HALO_BassiNest_Swivel_Sleeper_4.0_Signature_5244_Carousel_Image_6.jpg)). Our frame sits on the floor, with only a curved undercut (about 2-4 in deep). Whether the legs fit in it, and whether the nest then reaches across our 6 in ledge, is unknown ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md))."
+    - "Height fit is unknown: the sleep area's bottom tops out at 28.75 in ([HALO dimension image](https://www.halosleep.com/cdn/shop/files/HALO_BassiNest_Swivel_Sleeper_4.0_Signature_5244_Carousel_Image_6.jpg)), 0.25 in above our foot end (28.5 in) and 1.25 in below our head end (30 in). Inference: if the nest's underside must clear the mattress top, it passes over only near our foot end. HALO's page says it works with beds \"up to 29”\" and \"up to 30”\"; how that squares with the 28.75 in figure is unknown ([HALO page](https://www.halosleep.com/products/bassinest-4-0-signature), [bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md))."
+    - "No independent hands-on review of the 4.0 read: CR's list page scores the Halo Swivel 4.0 Air 76 (traditional group), but its detailed results were locked, and Babylist's review is sponsored by HALO ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md), [bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md))."
+  notes: |
+    - Ledge fit: unknown, low confidence. HALO's dimension image gives 1.5 in leg clearance under the bed and 20.5-28.75 in to the bottom of the sleep area, but not how far the legs must go under, the nest size or the post position ([HALO dimension image](https://www.halosleep.com/cdn/shop/files/HALO_BassiNest_Swivel_Sleeper_4.0_Signature_5244_Carousel_Image_6.jpg), [bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md)). A store visit with a tape measure, or HALO support, would settle it.
+    - `bedside_attach: true` here means "used beside the bed with the nest over it", not strapped on. As a bassinet, not a bedside sleeper, it claims ASTM F2194, not the bedside sleeper rule ([standards note](../../research/notes/2026-12-01-bassinet-bedside-sleeper-standards.md)).
+  research_notes:
+    - 2026-12-01-bedside-sleepers-platform-beds.md
+    - 2026-12-01-freestanding-bassinets.md
+    - 2026-12-01-bassinet-bedside-sleeper-standards.md
+    - 2026-12-01-bassinet-recall-check.md
+
+- id: babybjorn-cradle
+  name: BabyBjörn Cradle (art. no. 041121)
+  category: bassinet
+  status: candidate
+  brand: BabyBjörn
+  price_usd: 299.99
+  vendor_url: https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/
+  decision: null
+  specs:
+    footprint_in: [31, 23]         # maker "23 x 31 x 26 in"
+    fits_bed_height_in: null
+    max_child_lb: 18
+    bedside_attach: false          # manual: "must be placed on a horizontal floor"
+  safety:
+    standards: [ASTM F2194 (edition not stated)]   # product page, not the US manual
+    recalls: []
+    checked_on: "2026-12-01"
+  pros:
+    - "Freestanding, so the ledge does not matter; BabyGearLab calls it \"an excellent free-standing bassinet\" ([BabyGearLab](https://www.babygearlab.com/reviews/nursery-furniture/bassinet/babybjorn-cradle))."
+    - "Mesh, mattress and cover all machine washable ([BabyBjörn](https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/))."
+    - "Quick assembly (about 7 minutes) and folds to 5 in ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md))."
+  cons:
+    - "Low: mattress measured at 15.4 in, about 13-15 in below our mattress top; \"you will probably have to get out of bed\" to reach the baby ([BabyGearLab](https://www.babygearlab.com/reviews/nursery-furniture/bassinet/babybjorn-cradle))."
+    - "The rocking motion cannot be locked out ([CR](https://www.consumerreports.org/babies-kids/bassinets/best-bassinets-of-the-year-a7387524206/))."
+    - "Deep sleep surface strains the back, and the soft mattress could form a low spot at the ends ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md))."
+  notes: |
+    - BabyGearLab's hands-on test dates from 2019; CR's score (76, traditional group) is current ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md)).
+    - The ASTM F2194 claim is on the product page only, with no edition ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md)).
+  research_notes:
+    - 2026-12-01-freestanding-bassinets.md
+    - 2026-12-01-bassinet-bedside-sleeper-standards.md
+    - 2026-12-01-bassinet-recall-check.md
+
+- id: chicco-lullago-anywhere
+  name: Chicco LullaGo Anywhere (item 06079061710070)
+  category: bassinet
+  status: candidate
+  brand: Chicco
+  price_usd: 99.99
+  vendor_url: https://www.chiccousa.com/shop-our-products/bassinets/lullago-bassinets/lullago-anywhere-bassinet/79061.html
+  decision: null
+  specs:
+    footprint_in: [35, 22]         # maker "35" L x 22" W x 28" H"
+    fits_bed_height_in: null
+    max_child_lb: 20
+    bedside_attach: false          # no bedside mode stated
+  safety:
+    standards: []                  # none found on the page or in the 2019 manual
+    recalls: []
+    checked_on: "2026-12-01"
+  pros:
+    - "Freestanding and light (12 lb); CR: \"We couldn't find any flaws\" (portable group, 82) ([CR](https://www.consumerreports.org/babies-kids/bassinets/best-bassinets-of-the-year-a7387524206/))."
+    - "Folds flat with a carry bag; Babylist's \"Best Portable\" ([Babylist](https://www.babylist.com/hello-baby/best-bassinets))."
+    - "Cheapest of the set at $99.99 ([Chicco](https://www.chiccousa.com/shop-our-products/bassinets/lullago-bassinets/lullago-anywhere-bassinet/79061.html))."
+  cons:
+    - "Low: 28 in tall overall, so even the rail is below our mattress top; a parent likely gets out of bed ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md))."
+    - "Misuse risk: BabyGearLab saw the older LullaGo tip with pressure on the top rail; not retested on the Anywhere ([BabyGearLab](https://www.babygearlab.com/reviews/nursery-furniture/bassinet/chicco-lullago))."
+    - "No standard claim found on Chicco's page or in its 2019 manual ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md))."
+    - "Babylist says the mattress folds and leaves a ridge; Chicco says it does not fold ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md))."
+  notes: |
+    - Usability evidence is thin: no independent hands-on test of the Anywhere itself beyond CR's scores ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md)).
+  research_notes:
+    - 2026-12-01-freestanding-bassinets.md
+    - 2026-12-01-bassinet-bedside-sleeper-standards.md
+    - 2026-12-01-bassinet-recall-check.md
+
+# --- Rejected: their makers rule out our bed. Kept so nobody re-researches them.
+
+- id: halo-2-in-1-bedside-sleeper
+  name: HALO 2-in-1 Bedside Sleeper
+  category: bassinet
+  status: rejected
+  brand: HALO
+  price_usd: 199.99
+  vendor_url: https://www.halosleep.com/products/2-in-1-bedside-baby-bassinet-sleeper
+  specs:
+    footprint_in: [41, 24.5]
+    fits_bed_height_in: [19.7, 24.5]   # manual: floor to top of adult mattress; page calls it "bedside wall height"
+    max_child_lb: null
+    bedside_attach: true
+  notes: |
+    - Rejected 2026-12-01: its manual labels a bed whose frame sticks out past the mattress "UNACCEPTABLE", and its manual gives 19.7-24.5 in from floor to mattress top (the product page labels the same figures "bedside wall height"), below our 28.5-30 in ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md)).
+  research_notes:
+    - 2026-12-01-bedside-sleepers-platform-beds.md
+
+- id: babybay-maxi-tall
+  name: babybay Maxi Tall (US)
+  category: bassinet
+  status: rejected
+  brand: babybay
+  price_usd: 485
+  vendor_url: https://www.babybay.us/product/babybay-maxi-tall/
+  specs:
+    footprint_in: null
+    fits_bed_height_in: [10, 34.75]
+    max_child_lb: null
+    bedside_attach: true
+  notes: |
+    - Rejected 2026-12-01: its height range covers our bed, but its manual labels a bed whose frame sticks out past the mattress "UNACCEPTABLE". Inference: its legs would also hold it off the mattress by the ledge ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md)).
+  research_notes:
+    - 2026-12-01-bedside-sleepers-platform-beds.md
+
+- id: baby-delight-beside-me-dreamer
+  name: Baby Delight Beside Me Dreamer
+  category: bassinet
+  status: rejected
+  brand: Baby Delight
+  price_usd: null
+  vendor_url: https://www.babydelight.com/products/beside-me-dreamer-bassinet-bedside-sleeper-charcoal-tweed
+  specs:
+    footprint_in: [36.5, 27.5]
+    fits_bed_height_in: [22, 30]   # manual; product page says 20.5-28.6
+    max_child_lb: null
+    bedside_attach: true
+  notes: |
+    - Rejected 2026-12-01: its manual labels a bed with the "FRAME EXTENDED" past the mattress "UNACCEPTABLE" ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md)).
+  research_notes:
+    - 2026-12-01-bedside-sleepers-platform-beds.md
+
+- id: chicco-close-to-you
+  name: Chicco Close to You 3-in-1 Bedside Bassinet (item 79642)
+  category: bassinet
+  status: rejected
+  brand: Chicco
+  price_usd: 299.99
+  vendor_url: https://www.chiccousa.com/shop-our-products/bassinets/close-to-you-bassinets/close-to-you-3-in-1-bedside-bassinet/79642.html
+  specs:
+    footprint_in: [33.5, 28]
+    fits_bed_height_in: null       # maker gives 24-33.5 in to the bassinet bottom, not the mattress top
+    max_child_lb: 20
+    bedside_attach: true
+  notes: |
+    - Rejected 2026-12-01: its base rolls under the bed and needs 5 in of clearance; our frame sits on the floor ([bedside note](../../research/notes/2026-12-01-bedside-sleepers-platform-beds.md)).
+  research_notes:
+    - 2026-12-01-bedside-sleepers-platform-beds.md
