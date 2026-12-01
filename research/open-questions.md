@@ -613,7 +613,7 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   a test install in our Model Y, with the Mesa V3 as fallback. The seat
   came in the Minu V3 bundle (Nick, 2026-11-29). UPPAbaby.com, Babylist
   (snippet only) and Nordstrom take car seats back only unopened, and
-  Target may refuse opened items
+  Target (snippet only) may refuse opened items
   ([returns note](notes/2026-11-29-stroller-return-policies.md)). If the
   base fails the test install, is the plan to buy a Mesa V3 as well? Also
   record the unit's "Manufactured in" month and year. If it is before

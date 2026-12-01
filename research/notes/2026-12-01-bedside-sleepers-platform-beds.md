@@ -197,7 +197,7 @@ adjustable bases); our bed is tilted on purpose.
 ## Open questions
 
 - HALO 4.0: whether the 1.5 in is a gap height, how far a leg must go
-  under the bed, nest size, post position, minimum bed height. Ask HALO, or measure in
+  under the bed, nest size, post position, minimum bed height, and which figure governs: the image's 28.75 in or the page's 29/30 in. Ask HALO, or measure in
   a store.
 - Whether ASTM F2906 requires the "frame not in-line" diagram.
 - Newton and SnuzPod5 manuals not read.
