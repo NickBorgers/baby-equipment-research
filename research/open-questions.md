@@ -69,7 +69,8 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
 
 - [ ] **7. Budget for each category** — or a total. (`budget_usd`)
   Stroller, 2026-11-28 (Nick): budget is "largely a non-issue", so price
-  does not decide the stroller. Car seat and bassinet: not asked.
+  does not decide the stroller. Car seat and bassinet: not asked. The
+  bassinet is bought ($279.99, ADR 0006).
 
 - [x] **8. How will the stroller be used?** Answered 2026-11-27 (Nick):
   used for travel right away, from the start; never for running or
@@ -105,15 +106,19 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   plans. **Decided 2026-11-29 (Nick): compact — the UPPAbaby Minu V3**
   ([0005](../decisions/0005-buy-the-uppababy-minu-v3.md)).
 
-- [ ] **11. Basic bassinet or a smart (responsive) bassinet — and buy, rent,
+- [x] **11. Basic bassinet or a smart (responsive) bassinet — and buy, rent,
   or used?** Smart bassinets are much more expensive and are often rented.
   Their safety claims need primary sources, not marketing copy.
+  Answered 2026-12-07: bought, not rented. Nick bought the HALO
+  BassiNest 4.0 Signature direct from HALO
+  ([ADR 0006](../decisions/0006-buy-the-halo-bassinest-4-0.md)).
 
 - [ ] **12. Is used or hand-me-down gear acceptable, and for which
   categories?** Car seats have an expiry date and should not be reused after
   a crash, so a used car seat needs a known history. Strollers and bassinets
   need a recall check against the exact model and manufacture date.
-  Stroller, 2026-11-29 (Nick): **buying new.** Car seat and bassinet: not
+  Stroller, 2026-11-29 (Nick): **buying new.** Bassinet, 2026-12-07: bought
+  direct from HALO (ADR 0006). Car seat: not
   asked.
 
 - [ ] **13. Same brand across categories?** Staying in one brand ecosystem
@@ -196,7 +201,7 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
 
 ## Raised by household facts (2026-11-27)
 
-- [ ] **19. Can a bedside bassinet sit safely against our bed?** The frame
+- [x] **19. Can a bedside bassinet sit safely against our bed?** The frame
   is an upholstered platform that sticks out past the mattress, forming a
   ledge. Bedside sleepers are meant to sit flush against the mattress, with
   no gap a baby could slip into, and many have feet that slide under the bed
@@ -245,8 +250,13 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   unknown. Ledge fit unknown (item 56). Freestanding
   fallbacks: BabyBjörn Cradle and Chicco LullaGo Anywhere, both far below
   the mattress top. The fit check does not test the ledge; a new check is
-  proposed in item 57. Still open here: whether any bedside setup is safe
-  on this bed at all.
+  proposed in item 57.
+  **Answered 2026-12-07 by home test** ([home-test note](notes/2026-12-07-halo-bassinest-4-0-home-test.md)): we bought the HALO 4.0
+  Signature ([ADR 0006](../decisions/0006-buy-the-halo-bassinest-4-0.md)).
+  Its feet go about 3 in into the pocket under the ledge. Its deck stands
+  at 28.25 in, just below our mattress, and about 7 in out from it. So the
+  baby will sleep beside the bed, not level against the mattress. No strap-on bedside sleeper
+  is used.
 
 - [x] **20. Does "travel" include flying?** Answered 2026-11-27 (Nick):
   **yes.** So the stroller's fold size (overhead bin or gate check) and
@@ -644,6 +654,8 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   against a tilted mattress; whether the unit is certified to 16 CFR 1222;
   whether the strap set is in the box
   ([note](notes/2026-12-01-arms-reach-versatile-co-sleeper.md)).
+  2026-12-07: moot unless the HALO 4.0 is replaced; we did not buy the
+  Versatile ([ADR 0006](../decisions/0006-buy-the-halo-bassinest-4-0.md)).
 
 - [ ] **56. HALO BassiNest 4.0 geometry.** HALO's
   [dimension image](https://www.halosleep.com/cdn/shop/files/HALO_BassiNest_Swivel_Sleeper_4.0_Signature_5244_Carousel_Image_6.jpg) gives "Legs require 1.5" clearance under bed" and
@@ -655,6 +667,12 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   end. Inference: if the nest's underside must clear the mattress top, it passes over only near our foot end. HALO's page says it works with beds "up to 29”" and "up to 30”"; how that squares with the 28.75 in figure is unknown. Ask HALO which figure governs. A store
   visit with a tape measure, or HALO support, would settle it
   ([note](notes/2026-12-01-bedside-sleepers-platform-beds.md)).
+  **Partly answered 2026-12-07 by home test** ([home-test note](notes/2026-12-07-halo-bassinest-4-0-home-test.md)): the legs fit our
+  undercut (feet about 3 in under), and the deck is 28.25 in high and
+  about 7 in from the mattress (2026-12-13). It stands in the middle of
+  the bed's side for now and also works near the pillows; the final spot
+  is settled once in use. Still open: confirm in the manual that the
+  wall is meant to be pressed down only for a transfer.
 
 - [ ] **57. A ledge fit check.** `tools/fit.py` compares only floor space
   and mattress height, so a bedside model can read "fits" on height while
@@ -663,7 +681,8 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   (`underbed_clearance_in`) and whether the manual allows a frame that
   sticks out (`frame_overhang_ok`), compared with `home.bed_ledge_out_in`,
   `home.bed_ledge_undercut_in` and `home.bed_frame_floor_gap_in`. Not built
-  yet: no maker publishes the reach figure.
+  yet: no maker publishes the reach figure. 2026-12-07: no live bedside
+  candidate needs it now that we own the HALO 4.0 ([ADR 0006](../decisions/0006-buy-the-halo-bassinest-4-0.md)).
 
 - [ ] **58. Bassinet usability evidence.** No independent hands-on review
   of the Versatile or the HALO 4.0 was read, and only old or retailer
@@ -671,6 +690,9 @@ Seeded 2026-11-27 when the repo was created. No research has been done yet.
   CR proxy showed scores on list pages only. The "What to judge" rows on
   staying flush, cleaning and daily friction are largely unanswered
   ([freestanding note](notes/2026-12-01-freestanding-bassinets.md)).
+  2026-12-07: the household owns the HALO 4.0 Signature ([home-test note](notes/2026-12-07-halo-bassinest-4-0-home-test.md)). Record
+  daily-use findings there as they come: lifting the baby out at night,
+  swivel, cleaning.
 
 - [ ] **59. Mattress height with an adult lying at the edge.** Split from
   item 6 on 2026-12-01. It is not recorded whether the 28.5-30 in

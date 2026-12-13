@@ -3,7 +3,7 @@
 
 # Candidate comparison
 
-19 candidates. 2 are decided (selected, ordered or owned); 0 still have no price.
+19 candidates. 3 are decided (selected, ordered or owned); 0 still have no price.
 
 `?` means not researched yet. See `research/open-questions.md`. The car seat `213a` column is decision 0001's side-impact requirement.
 
@@ -34,15 +34,15 @@ Each candidate links to its own page. All pages are listed in [products/README.m
 
 | Candidate | Status | Price | footprint_in | fits_bed_height_in | max_child_lb | Pros | Cons | ADR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [`arms-reach-versatile-co-sleeper`](products/arms-reach-versatile-co-sleeper.md) — Arm's Reach Versatile Co-Sleeper (7100-RU2, 2026 listing) | candidate | $250.00 | 36×28.5 | 21–30 | ? | 3 | 6 | — |
-| [`babybjorn-cradle`](products/babybjorn-cradle.md) — BabyBjörn Cradle (art. no. 041121) | candidate | $299.99 | 31×23 | ? | 18 | 3 | 3 | — |
-| [`chicco-lullago-anywhere`](products/chicco-lullago-anywhere.md) — Chicco LullaGo Anywhere (item 06079061710070) | candidate | $99.99 | 35×22 | ? | 20 | 3 | 4 | — |
-| [`halo-bassinest-swivel-4-0`](products/halo-bassinest-swivel-4-0.md) — HALO BassiNest Swivel Sleeper 4.0 (Signature / Air) | candidate | $279.99 | 32.75×32.75 | ? | 20 | 2 | 3 | — |
+| [`halo-bassinest-swivel-4-0`](products/halo-bassinest-swivel-4-0.md) — HALO BassiNest Swivel Sleeper 4.0 Signature (we own this; Air shares the manual) | owned | $279.99 | 32.75×32.75 | ? | 20 | 3 | 3 | [0006](../decisions/0006-buy-the-halo-bassinest-4-0.md) |
+| [`arms-reach-versatile-co-sleeper`](products/arms-reach-versatile-co-sleeper.md) — Arm's Reach Versatile Co-Sleeper (7100-RU2, 2026 listing) | rejected | $250.00 | 36×28.5 | 21–30 | ? | 3 | 6 | [0006](../decisions/0006-buy-the-halo-bassinest-4-0.md) |
 | [`baby-delight-beside-me-dreamer`](products/baby-delight-beside-me-dreamer.md) — Baby Delight Beside Me Dreamer | rejected | ? | 36.5×27.5 | 22–30 | ? | 0 | 0 | — |
 | [`babybay-maxi-tall`](products/babybay-maxi-tall.md) — babybay Maxi Tall (US) | rejected | $485.00 | ? | 10–34.75 | ? | 0 | 0 | — |
+| [`babybjorn-cradle`](products/babybjorn-cradle.md) — BabyBjörn Cradle (art. no. 041121) | rejected | $299.99 | 31×23 | ? | 18 | 3 | 3 | [0006](../decisions/0006-buy-the-halo-bassinest-4-0.md) |
 | [`chicco-close-to-you`](products/chicco-close-to-you.md) — Chicco Close to You 3-in-1 Bedside Bassinet (item 79642) | rejected | $299.99 | 33.5×28 | ? | 20 | 0 | 0 | — |
+| [`chicco-lullago-anywhere`](products/chicco-lullago-anywhere.md) — Chicco LullaGo Anywhere (item 06079061710070) | rejected | $99.99 | 35×22 | ? | 20 | 3 | 4 | [0006](../decisions/0006-buy-the-halo-bassinest-4-0.md) |
 | [`halo-2-in-1-bedside-sleeper`](products/halo-2-in-1-bedside-sleeper.md) — HALO 2-in-1 Bedside Sleeper | rejected | $199.99 | 41×24.5 | 19.7–24.5 | ? | 0 | 0 | — |
 
 ## Cost of decided items
 
-Known so far: **$899.98** across 2 priced, decided items.
+Known so far: **$1,179.97** across 3 priced, decided items.

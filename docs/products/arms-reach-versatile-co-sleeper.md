@@ -5,11 +5,11 @@
 
 - **Id:** `arms-reach-versatile-co-sleeper`
 - **Category:** bassinet
-- **Status:** candidate
+- **Status:** rejected
 - **Price:** $250.00
 - **Brand:** Arm's Reach
 - **Maker's page:** <https://www.armsreach.com/products/versatile-co-sleeper>
-- **Decision:** none yet
+- **Decision:** [ADR 0006: Buy the HALO BassiNest Swivel 4.0 Signature as our bassinet](../../decisions/0006-buy-the-halo-bassinest-4-0.md)
 
 ## Key specs
 
@@ -47,12 +47,7 @@ Misuse risks come first.
 
 ## Fit and compatibility
 
-| Against | Result | Detail |
-| --- | --- | --- |
-| bedside floor space | fits | footprint vs. floor space |
-| adult bed height | fits | bed height vs. maker's range only; a ledge or frame overhang is not checked |
-
-[FIT.md](../FIT.md) explains the method.
+Rejected candidates are not fit-checked.
 
 ## Still unknown
 
@@ -63,7 +58,8 @@ The notes below and `research/open-questions.md` may list more.
 
 ## Notes
 
-- Ledge fit: unknown. The maker says platform beds suit it but publishes no ledge geometry. Questions for Arm's Reach are in the [Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md) and [open question 19](../../research/open-questions.md).
+- Not bought: we own the HALO BassiNest 4.0 ([ADR 0006](../../decisions/0006-buy-the-halo-bassinest-4-0.md)); its ledge fit was never confirmed.
+- Ledge fit: unknown. The maker says platform beds suit it but publishes no ledge geometry. Questions for Arm's Reach are in the [Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md) and [open question 55](../../research/open-questions.md).
 - The bed-height fit check reads 21-30 in, the product page's height settings ("21", 22", … 30""). The same page also says "Fits adult bed mattresses with heights from 20" to 30"". The maker's FAQ says "For a bed higher than 30”, the VERSATILE works", and its guide says 16-24 in ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md)).
 - The strap and plate are listed as optional on the product page but shown as included in a product image ([Versatile note](../../research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md)).
 - CPSC recall 11-187 (2011) covered Arm's Reach Original and Universal models made 1997-2001, not the Versatile ([recall note](../../research/notes/2026-12-01-bassinet-recall-check.md)).

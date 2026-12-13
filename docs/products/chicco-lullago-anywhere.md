@@ -5,11 +5,11 @@
 
 - **Id:** `chicco-lullago-anywhere`
 - **Category:** bassinet
-- **Status:** candidate
+- **Status:** rejected
 - **Price:** $99.99
 - **Brand:** Chicco
 - **Maker's page:** <https://www.chiccousa.com/shop-our-products/bassinets/lullago-bassinets/lullago-anywhere-bassinet/79061.html>
-- **Decision:** none yet
+- **Decision:** [ADR 0006: Buy the HALO BassiNest Swivel 4.0 Signature as our bassinet](../../decisions/0006-buy-the-halo-bassinest-4-0.md)
 
 ## Key specs
 
@@ -45,11 +45,7 @@ Misuse risks come first.
 
 ## Fit and compatibility
 
-| Against | Result | Detail |
-| --- | --- | --- |
-| bedside floor space | fits | footprint vs. floor space |
-
-[FIT.md](../FIT.md) explains the method.
+Rejected candidates are not fit-checked.
 
 ## Still unknown
 
@@ -60,6 +56,7 @@ The notes below and `research/open-questions.md` may list more.
 
 ## Notes
 
+- Not bought: we own the HALO BassiNest 4.0 ([ADR 0006](../../decisions/0006-buy-the-halo-bassinest-4-0.md)); it was a freestanding fallback.
 - Usability evidence is thin: no independent hands-on test of the Anywhere itself beyond CR's scores ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md)).
 
 ## Research notes

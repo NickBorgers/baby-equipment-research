@@ -3,7 +3,7 @@
 
 # Compatibility and fit
 
-18 checks: 12 fit, 2 do not fit, 4 have insufficient data.
+14 checks: 8 fit, 2 do not fit, 4 have insufficient data.
 
 An unknown never counts as a fit. See `tools/fit.py` for the method and the `fit-check` skill for how to read this.
 
@@ -52,11 +52,7 @@ Nothing to check yet.
 
 | Candidate | Against | Result | Detail |
 | --- | --- | --- | --- |
-| `arms-reach-versatile-co-sleeper` | bedside floor space | fits | footprint vs. floor space |
 | `halo-bassinest-swivel-4-0` | bedside floor space | fits | footprint vs. floor space |
-| `babybjorn-cradle` | bedside floor space | fits | footprint vs. floor space |
-| `chicco-lullago-anywhere` | bedside floor space | fits | footprint vs. floor space |
-| `arms-reach-versatile-co-sleeper` | adult bed height | fits | bed height vs. maker's range only; a ledge or frame overhang is not checked |
 | `halo-bassinest-swivel-4-0` | adult bed height | insufficient data | bed height vs. maker's range only; a ledge or frame overhang is not checked |
 
 ## What blocks a real answer

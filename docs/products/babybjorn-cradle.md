@@ -5,11 +5,11 @@
 
 - **Id:** `babybjorn-cradle`
 - **Category:** bassinet
-- **Status:** candidate
+- **Status:** rejected
 - **Price:** $299.99
 - **Brand:** BabyBjörn
 - **Maker's page:** <https://www.babybjorn.com/products/baby-cradle-and-travel-crib/baby-cradle/>
-- **Decision:** none yet
+- **Decision:** [ADR 0006: Buy the HALO BassiNest Swivel 4.0 Signature as our bassinet](../../decisions/0006-buy-the-halo-bassinest-4-0.md)
 
 ## Key specs
 
@@ -42,11 +42,7 @@
 
 ## Fit and compatibility
 
-| Against | Result | Detail |
-| --- | --- | --- |
-| bedside floor space | fits | footprint vs. floor space |
-
-[FIT.md](../FIT.md) explains the method.
+Rejected candidates are not fit-checked.
 
 ## Still unknown
 
@@ -56,6 +52,7 @@ The notes below and `research/open-questions.md` may list more.
 
 ## Notes
 
+- Not bought: we own the HALO BassiNest 4.0 ([ADR 0006](../../decisions/0006-buy-the-halo-bassinest-4-0.md)); it was a freestanding fallback.
 - BabyGearLab's hands-on test dates from 2019; CR's score (76, traditional group) is current ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md)).
 - The ASTM F2194 claim is on the product page only, with no edition ([freestanding note](../../research/notes/2026-12-01-freestanding-bassinets.md)).
 
