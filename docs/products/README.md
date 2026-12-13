@@ -28,4 +28,13 @@ One page per candidate, generated from `candidates/items/*.yaml`. Each page summ
 
 ## bassinet
 
-No products yet.
+| Product | Status | Price |
+| --- | --- | --- |
+| [HALO BassiNest Swivel Sleeper 4.0 Signature (we own this; Air shares the manual)](halo-bassinest-swivel-4-0.md) | owned | $279.99 |
+| [Arm's Reach Versatile Co-Sleeper (7100-RU2, 2026 listing)](arms-reach-versatile-co-sleeper.md) | rejected | $250.00 |
+| [Baby Delight Beside Me Dreamer](baby-delight-beside-me-dreamer.md) | rejected | ? |
+| [babybay Maxi Tall (US)](babybay-maxi-tall.md) | rejected | $485.00 |
+| [BabyBjörn Cradle (art. no. 041121)](babybjorn-cradle.md) | rejected | $299.99 |
+| [Chicco Close to You 3-in-1 Bedside Bassinet (item 79642)](chicco-close-to-you.md) | rejected | $299.99 |
+| [Chicco LullaGo Anywhere (item 06079061710070)](chicco-lullago-anywhere.md) | rejected | $99.99 |
+| [HALO 2-in-1 Bedside Sleeper](halo-2-in-1-bedside-sleeper.md) | rejected | $199.99 |

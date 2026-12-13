@@ -1,0 +1,105 @@
+{
+  "fingerprint": "e2ed6b6b2a51a8b487a27577994a211067df14abaa349e558261b9b0b0ed7142",
+  "verdict": "pass",
+  "verified_by": "research-verifier",
+  "model": "claude-fable-5-2",
+  "date": "2026-12-13T21:39:01+00:00",
+  "branch": "bassinet-research",
+  "base": "2a799cd9379ce170af5646afa438609eb4834af4",
+  "files": [
+    {
+      "path": "candidates/items/bassinet.yaml",
+      "sha256": "94b318f0a4e2783a681ea4d2e77b1f97751fc6cdd2c3d20c4af9982f6ba379ab"
+    },
+    {
+      "path": "categories/bassinet/README.md",
+      "sha256": "6cecd7e3d7de11e75950009d205072bdfbdd26dcc64d014b726ae0e50902a6a0"
+    },
+    {
+      "path": "decisions/0006-buy-the-halo-bassinest-4-0.md",
+      "sha256": "e35f6889a7de63240726b308cc03cd361faf09c04a9bd5975b0df831daf932ba"
+    },
+    {
+      "path": "docs/COMPARISON.md",
+      "sha256": "4feb7fdfc89e533c6a4f72eeac5d787bec8c172cd6c7484173b5face1b07d454"
+    },
+    {
+      "path": "docs/FIT.md",
+      "sha256": "e26d3d950da49b922c602c2eac87d95dcf943b9cd020ced6531998a197d52dac"
+    },
+    {
+      "path": "docs/products/README.md",
+      "sha256": "72cb443f64c5b1deae50ff408895d0126dcdc9a97ff611d6b9d60af25582b6bb"
+    },
+    {
+      "path": "docs/products/arms-reach-versatile-co-sleeper.md",
+      "sha256": "49715a84f1845f05ac9e4fc0c5ea855cc57e364f413f9bd83b5ee7e468763dbf"
+    },
+    {
+      "path": "docs/products/baby-delight-beside-me-dreamer.md",
+      "sha256": "8cbb8b9447e5978f7133df0c6d941ed736ee6e5745e80e72add02c024ca10450"
+    },
+    {
+      "path": "docs/products/babybay-maxi-tall.md",
+      "sha256": "28e88ee164a1b4af99912369538041e5ccfefe306d8d317b7ee11cbb33f43a4a"
+    },
+    {
+      "path": "docs/products/babybjorn-cradle.md",
+      "sha256": "b046589afb0aabcfcb5c6b1a066c26b6c5ebe4d41aa225dba39e05b00149f747"
+    },
+    {
+      "path": "docs/products/chicco-close-to-you.md",
+      "sha256": "1df164a768c8843dcb041941caf90f677b3750214f92d6a83d71ca9a11dbb507"
+    },
+    {
+      "path": "docs/products/chicco-lullago-anywhere.md",
+      "sha256": "9efcbb3d6fb4ef11941a1057b4133d8ffa88488413430a6d1d110607e1d94818"
+    },
+    {
+      "path": "docs/products/halo-2-in-1-bedside-sleeper.md",
+      "sha256": "e22a73c8be3b6c37e94eac83b198dc2a0a7739ba86c82596adc6f45c97436098"
+    },
+    {
+      "path": "docs/products/halo-bassinest-swivel-4-0.md",
+      "sha256": "80715ebd64ec5ecbe9d8d66212db35387092fd0b0d298ac1f056ef007bd6d181"
+    },
+    {
+      "path": "household/household.yaml",
+      "sha256": "7247ac086fa9a4c43d73dd5abfc2ba9f548b6e92575f9f0d36ddc9afcc4d9f29"
+    },
+    {
+      "path": "research/notes/2026-12-01-arms-reach-versatile-co-sleeper.md",
+      "sha256": "7f8a853f9efd3061e66de4526123ce5fece09b4a984e5b430dc85b886b3fd3e8"
+    },
+    {
+      "path": "research/notes/2026-12-01-bassinet-bedside-sleeper-standards.md",
+      "sha256": "8257576208f9ae08af596c28ee6dcd3055280692f3c3306a5e5fb5feecd2d7a0"
+    },
+    {
+      "path": "research/notes/2026-12-01-bassinet-recall-check.md",
+      "sha256": "dce5175ee3c7635d05fcd00aead0921e57f70169e8e4366402c46e7fbf91aa8b"
+    },
+    {
+      "path": "research/notes/2026-12-01-bedside-sleepers-platform-beds.md",
+      "sha256": "4847d53c2d37f00306c69d74f9bafaba87f413faeef55a66b2665c31938151a4"
+    },
+    {
+      "path": "research/notes/2026-12-01-freestanding-bassinets.md",
+      "sha256": "2bc8b99a810610034aaf595e45c6c141eeed9818bb1a969463dc7788afb39c42"
+    },
+    {
+      "path": "research/notes/2026-12-07-halo-bassinest-4-0-home-test.md",
+      "sha256": "ac0f01e82b0cde77e2589fca539900d922f1e16fea7810435c6c4044d88ac522"
+    },
+    {
+      "path": "research/open-questions.md",
+      "sha256": "61d3747ea7366811589089c572efa2b617597b1ed77d1fd61c1124eed93c6ff7"
+    }
+  ],
+  "findings": {
+    "blocking": 0,
+    "advisory": 9
+  },
+  "spot_checked": "1 of 1 URLs (curl, image viewed): HALO 4.0 Signature dimension image",
+  "report": "VERDICT: PASS\nFingerprint: e2ed6b6b2a51a8b487a27577994a211067df14abaa349e558261b9b0b0ed7142\nFiles reviewed: candidates/items/bassinet.yaml, categories/bassinet/README.md, decisions/0006-buy-the-halo-bassinest-4-0.md, research/notes/2026-12-07-halo-bassinest-4-0-home-test.md, research/open-questions.md (bassinet items 6, 7, 11, 12, 15, 17, 19, 53-59), household/household.yaml, the five 2026-12-01 bassinet notes (bedside, freestanding, Versatile, standards, recall) in full, docs/products/halo-bassinest-swivel-4-0.md in full, and the bassinet rows of docs/COMPARISON.md, docs/FIT.md and docs/products/README.md (+ 4 related files read: AGENTS.md, research/TEMPLATE.md, the bedside_attach definition in candidates/schema.yaml, and the previous FAIL stamp d3279e04). The other seven docs/products pages were read only as they appear in the diff output (three in full, four not opened); they are generated from the YAML I reviewed.\nSpot checks: 1 of 1 URLs (curl, then viewed the image): HALO's 4.0 Signature dimension image. It shows \"Legs require 1.5\" clearance under bed\", \"Height to bottom of sleep area 20.5\" -28.75\"\", 32.75\" length and width, 32.75\"-41\" overall height, 21.7 lbs, and four legs on a centre post. All match the bedside note and the YAML. The HALO manual and CR pages were not re-read.\n\nStatus of the previous run (d3279e04): the one blocking finding is fixed. The F2194 claim for the 4.0 now links the bedside note, which holds the manual quote \"conform to the safety requirements of ASTM F2194\", in ADR Rationale 3, the YAML notes and the category README. The standards note link is kept only for \"the bassinet standard, not the bedside sleeper rule\". Previous advisories 1-6 and 8 are fixed. Advisory 7 is partly fixed (see 4 below).\n\nBlocking findings\nNone.\n\nAdvisory findings\n1. candidates/items/bassinet.yaml, halo-bassinest-swivel-4-0, notes (fourth bullet) \u2014 check 1, link\n   Claim: \"`bedside_attach: true` records the maker's intended use: the nest swivels over the bed, with no strap.\"\n   Problem: the only link in that passage is the home-test note, which says it holds no maker facts. The maker's intended use is in the bedside note (\"swivel bassinet, no bed attachment\"; \"HALO's intended setup puts the legs under the bed\"). Note also that the public product page shows \"Bedside attach: yes\" while the README says \"The HALO 4.0 we bought does not attach\". The note explains it, but a reader of the specs table alone may not see it.\n   Fix: add the bedside note link after \"with no strap\".\n2. decisions/0006, Context \u2014 check 3, wording\n   Claim: \"The first research round found no bedside sleeper whose maker covers a ledge like ours.\"\n   Problem: the Versatile note quotes Arm's Reach: \"For Platform beds, or any bed with a frame that sticks out ... The Versatile will work for you.\" The ADR's own Alternatives section has it right (\"names beds 'with a frame that sticks out', but publishes no ledge figures\").\n   Fix: \"found no bedside sleeper whose maker publishes figures that cover a ledge like ours\".\n3. candidates/items/bassinet.yaml, halo cons (second) \u2014 check 1, wording\n   Claim: \"only the curved pocket under the ledge takes the feet, about 3 in deep at our bed\"\n   Problem: it can read as the pocket being 3 in deep. household.yaml records the undercut as about 4 in for a thin foot; Nick's words are \"The feet tips went about 3 inches under our bedframe curve.\"\n   Fix: \"the feet go about 3 in into it\".\n4. categories/bassinet/README.md, Open questions, and research/open-questions.md item 11 \u2014 check 4\n   Claim: \"See `research/open-questions.md` items 7, 12, 15, 17 and 53-59. Items 6, 11 and 19 are answered.\"\n   Problem: item 15 is ticked and marked \"Answered 2026-12-01\", but is listed with the open ones. Item 11 is ticked on \"bought, not rented\"; no line answers \"basic or smart\".\n   Fix: move 15 to the answered list. In item 11, add a sourced line on basic or smart, or say that part was not asked.\n5. research/open-questions.md item 56 \u2014 check 4\n   Claim: \"A store visit with a tape measure, or HALO support, would settle it\"\n   Problem: the home test replaced that step. The dated \"Partly answered 2026-12-07\" text follows directly, so it does not mislead much.\n   Fix: optional; add \"(superseded by the home test)\" after that sentence.\n6. decisions/0006, front matter and Context \u2014 check 3, dates\n   Claim: \"date: 2026-12-07\" with \"The deck stands at 28.25 in\", \"about 7 in\", \"about 3 in\"\n   Problem: the home-test note says those measurements came in the 2026-12-13 follow-up; the first report had rough figures only. The ADR does not say so. The YAML notes do (\"Home test 2026-12-07 and 2026-12-13\").\n   Fix: one clause in Context or Rationale 1: \"measured 2026-12-13\".\n7. docs/products pages for halo-2-in-1-bedside-sleeper, babybay-maxi-tall, baby-delight-beside-me-dreamer, chicco-close-to-you \u2014 check 3, rendering\n   Claim: \"Decision: none yet\"\n   Problem: all four are rejected, and ADR 0006 names them under Alternatives considered. \"None yet\" reads as pending. They were rejected in the first round, before the ADR, so the YAML is not wrong.\n   Fix: optional; set `decision: \"0006\"` on them and add them to the ADR's `candidates` list, or leave as is.\n8. Privacy, low (check 5), carried over \u2014 Nick's call\n   Claim: \"So the baby will sleep beside the bed\" (ADR summary, YAML con, open question 19) and \"before the baby uses the bassinet\" (ADR Consequences)\n   Problem: in files dated 2026-12-07 to 2026-12-13 this shows the baby had not arrived by then. No date is given and the repo already implies it elsewhere.\n9. Carried over, not yet done: the bedside note records the 4.0 manual as \"layout stamp 10/20/25\"; an earlier run saw \"Rev. 2025.8.12\" at the same URL. Check both when the manual's wall section is re-read (open question 56).\n\nChecks that passed, for the record\n- Household figures (3 in, 28.25 in, 7 in, $279.99, \"we lowered it a bit\", middle of the bed, near the pillows) match Nick's quotes in the home-test note word for word in every file. The 0.25-1.75 in arithmetic is right. The \"about 1 in in the middle\" figure is labelled an inference in the note.\n- Home-test note confidence \"high\" is allowed: measured by the household. It rates the wall reading and the comparison with HALO's range low, and no file states either as fact.\n- No file claims the 7 in setup meets a standard or is safe. The wall's intended use is labelled as Nick's reading, not checked against the manual, in the ADR, the YAML and open question 56.\n- ADR status (accepted), candidate status (owned; three rejected) and `decision: \"0006\"` agree. COMPARISON's cost total (899.98 + 279.99 = 1,179.97) is right.\n- Rule 9: the ADR lists the uncovered \"What to judge\" rows and the different-version evidence.\n- The ADR is a new, untracked file, so rule 3 (no edits to an accepted ADR) does not apply yet.\n"
+}

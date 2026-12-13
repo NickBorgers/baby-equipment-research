@@ -3,7 +3,7 @@
 
 # Compatibility and fit
 
-12 checks: 7 fit, 2 do not fit, 3 have insufficient data.
+14 checks: 8 fit, 2 do not fit, 4 have insufficient data.
 
 An unknown never counts as a fit. See `tools/fit.py` for the method and the `fit-check` skill for how to read this.
 
@@ -50,10 +50,14 @@ Nothing to check yet.
 
 ## Bassinet beside the bed
 
-Nothing to check yet.
+| Candidate | Against | Result | Detail |
+| --- | --- | --- | --- |
+| `halo-bassinest-swivel-4-0` | bedside floor space | fits | footprint vs. floor space |
+| `halo-bassinest-swivel-4-0` | adult bed height | insufficient data | bed height vs. maker's range only; a ledge or frame overhang is not checked |
 
 ## What blocks a real answer
 
+- halo-bassinest-swivel-4-0 specs.fits_bed_height_in
 - household vehicle '2022 Tesla Model Y' rear_seat_width_in
 - mockingbird-travel-stroller compat for uppababy-mesa-v3
 - uppababy-aria-v2 specs.base_width_in

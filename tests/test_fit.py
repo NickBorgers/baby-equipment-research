@@ -210,3 +210,19 @@ def test_storage_check_dropped_only_when_household_says_unlimited():
     assert [c.outcome for c in asked] == [fit.UNKNOWN]
     dropped = fit.run(items, {"home": {"stroller_storage_limited": False}})
     assert dropped["Stroller in its storage spot"] == []
+
+
+def test_bed_height_span_needs_both_ends_in_range():
+    home = {"bed_top_height_in": [28.5, 30]}
+    covers = bassinet(bedside_attach=True, fits_bed_height_in=[20, 32])
+    half = bassinet(bedside_attach=True, fits_bed_height_in=[20, 29])
+    unknown = bassinet(bedside_attach=True, fits_bed_height_in=[20, None])
+    assert fit.bassinet_bed_height(covers, home).outcome == fit.FITS
+    assert fit.bassinet_bed_height(half, home).outcome == fit.NO_FIT
+    assert fit.bassinet_bed_height(unknown, home).outcome == fit.UNKNOWN
+
+
+def test_bed_height_span_one_end_fails_other_unknown_is_no_fit():
+    home = {"bed_top_height_in": [None, 30]}
+    low = bassinet(bedside_attach=True, fits_bed_height_in=[20, 29])
+    assert fit.bassinet_bed_height(low, home).outcome == fit.NO_FIT
